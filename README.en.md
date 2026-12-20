@@ -1,22 +1,36 @@
-[Versión en español](https://github.com/Alexiisart) · [Portfolio](https://alexiisdev.framer.website/) · [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+[Versión en español](https://github.com/Alexiisart) · [Design on Behance](https://www.behance.net/alexiisguillen1) · [LinkedIn](https://www.linkedin.com/in/alexiisart/)
 
-![Pedro Alexis Guillen Lar · Senior Full Stack Developer · Angular, NestJS and design systems](./assets/header.svg)
+![Pedro Alexis Guillen Lar · Senior Full Stack Developer · APIs, automation, data and design](./assets/header.svg)
 
-I build **Angular** applications for teams that need simpler forms, reliable API integrations and reusable UI components. I have **7+ years of experience** in software development and founded **OpenIIS**.
+I build software and design digital products. If your team keeps copying the same details across forms, spreadsheets and documents, I can connect those steps and automate the checks. I have **7+ years of experience** and founded **OpenIIS**.
 
 **[Request a project quote ↗](mailto:pguillenlar@gmail.com?subject=Project%20quote&body=Hi%20Alexis%2C%0A%0AI%20need%20help%20with%3A%20%0APublic%20example%20or%20link%3A%20%0ATarget%20date%3A%20)**  
-Tell me what your users are trying to do and where they get stuck. I can propose a first deliverable, price and timeline.
+Tell me which process you want to improve and what a good result looks like. I’ll propose a first deliverable with a price and timeline.
 
 ## What I can deliver
 
-| Your team needs to… | What you get |
+| Your goal | What you get |
 | --- | --- |
-| Fix a broken Angular form | A reproducible case, a patch and a regression test. |
-| Turn a Figma design into a working interface | Responsive components with loading, error and success states. |
-| Replace inconsistent controls across screens | A component library with shared styles, usage examples and an integration guide. |
-| Connect a user flow to an API | Angular integration, validation and a NestJS endpoint if needed. |
+| Connect two systems | An API or integration with validation, error handling and usage examples. |
+| Enter information once | A workflow that generates documents and flags incomplete records from a single data source. |
+| Reconcile two reports | A SQL query or script that flags duplicates, missing records and discrepancies in amounts. |
+| Design a brand or product | A visual identity, graphic assets or a clickable Figma prototype tailored to the project. |
+| Improve an existing app | A code review, a tested fix or reusable Angular components. |
 
-## Try the software
+**Backend and data** · NestJS, C#, .NET, PostgreSQL and Firebase  
+**Applications and design** · Angular, TypeScript, RxJS, React, Figma and Adobe
+
+## Samples and projects
+
+### [From quote to packing list](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing) · API and automation
+
+If a customer orders 12 units and the warehouse packs 8, how many are left to ship? This demo calculates the balance by line, flags missing customs codes and keeps prices off the packing list. All data is fictional.
+
+[See the result](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/packing.svg) · [Read the tests](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
+
+### [Graphic design](https://www.behance.net/alexiisguillen1) · Behance
+
+My work at the **Dominican Telecommunications Institute (INDOTEL)** included graphic design and web development. My visual portfolio is on Behance.
 
 ### [OpenIIS UI](https://ui.openiis.org/) · Design system
 
@@ -32,6 +46,8 @@ I built the Angular interface with local storage. Create a list, drag a subtask 
 
 ## Insurance products at Seguros Reservas
 
+I lead Angular frontend work, review code and support the team with backend and database tasks.
+
 - **[Travel insurance](https://viajes.segurosreservas.com/)** — I designed the interface and built much of the Angular quote and purchase flow, including reusable components and API integrations.
 - **[Vehicle insurance](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle)** — I designed the interface and built much of the frontend for selecting a vehicle and comparing premiums.
 - **[Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)** — I implemented forms to manage clients, policies and quotes. Sign-in required.
@@ -41,10 +57,6 @@ I built the Angular interface with local storage. Create a list, drag a subtask 
 
 I developed components and services for **Seguros Reservas UI**, contributed to the **payment link** interface and designed the user experience for the **single sign-on portal**.
 
-My earlier work at the **Dominican Telecommunications Institute (INDOTEL)** included graphic design and web development.
-
-- **Frontend and design** — Angular, TypeScript, RxJS, Sass, React and Figma.
-- **Backend and data** — NestJS, C#, .NET, PostgreSQL and Firebase.
 - **Delivery** — Git, GitHub, Azure DevOps and Postman.
 
 </details>

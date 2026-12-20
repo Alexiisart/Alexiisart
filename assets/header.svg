@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 218" width="1160" height="218" role="img" aria-labelledby="title desc">
   <title id="title">Pedro Alexis Guillen Lar</title>
-  <desc id="desc">Senior Full Stack Developer · Angular, NestJS, Design Systems</desc>
+  <desc id="desc">Senior Full Stack Developer · APIs, Automation, Data, UX/UI</desc>
   <defs>
     <linearGradient id="background" x1="0" x2="1" y1="0" y2=".25">
       <stop stop-color="#0e182b"/><stop offset="1" stop-color="#142941"/>
@@ -17,7 +17,7 @@
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="44" y="58" fill="#73ead8" font-weight="bold" font-size="20" letter-spacing="3">SENIOR FULL STACK DEVELOPER</text>
     <text x="41" y="123" fill="#f5f9ff" font-weight="bold" font-size="55" letter-spacing="-1.7">Pedro Alexis Guillen Lar</text>
-    <text x="44" y="171" fill="#c1d4eb" font-size="27">Angular   ·   NestJS   ·   Design Systems</text>
+    <text x="44" y="171" fill="#c1d4eb" font-size="27">APIs   ·   Automation   ·   Data   ·   UX/UI</text>
   </g>
   <g stroke="#7bead5" stroke-width="2.5" fill="none">
     <path d="M813 61h26q12 0 12 12v22q0 14 14 14h45M813 157h26q12 0 12-12v-22q0-14 14-14" stroke-dasharray="5 4"/>
