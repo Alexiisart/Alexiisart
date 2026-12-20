@@ -1,138 +1,54 @@
-# 🛠️ Stack Tecnológico
+[English version](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) · [Portafolio](https://alexiisdev.framer.website/) · [LinkedIn](https://www.linkedin.com/in/alexiisart/)
 
-<div align="center">
+![Pedro Alexis Guillen Lar · Senior Full Stack Developer · Angular, NestJS y sistemas de diseño](./assets/header.svg)
 
-### Frontend & Arquitectura
+Diseño y desarrollo aplicaciones en **Angular** para equipos que necesitan simplificar formularios, conectar sus APIs o reutilizar componentes entre productos. Tengo más de **7 años de experiencia** y soy fundador de **OpenIIS**.
 
-![HTML5](https://img.shields.io/badge/HTML5-444?style=flat\&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-444?style=flat\&logo=css3)
-![SASS](https://img.shields.io/badge/SASS-444?style=flat\&logo=sass)
-![JavaScript](https://img.shields.io/badge/JavaScript-444?style=flat\&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-444?style=flat\&logo=typescript)
-![Angular](https://img.shields.io/badge/Angular-444?style=flat\&logo=angular)
-![React](https://img.shields.io/badge/React-444?style=flat\&logo=react)
-![RxJS](https://img.shields.io/badge/RxJS-444?style=flat\&logo=rxjs)
+**[Pedir una cotización por correo ↗](mailto:pguillenlar@gmail.com?subject=Cotizaci%C3%B3n%20de%20proyecto&body=Hola%20Alexis%2C%0A%0AQuiero%20resolver%20lo%20siguiente%3A%20%0AEnlace%20o%20ejemplo%20p%C3%BAblico%3A%20%0AFecha%20objetivo%3A%20)**  
+Cuéntame qué necesita hacer tu usuario y dónde se atasca. Con eso puedo proponerte un primer entregable, un precio y un plazo.
 
-### Backend & Servicios
+## ¿En qué puedo ayudarte?
 
-![C#](https://img.shields.io/badge/C%23-444?style=flat\&logo=csharp)
-![.NET Core](https://img.shields.io/badge/.NET%20Core-444?style=flat\&logo=dotnet)
-![NestJS](https://img.shields.io/badge/NestJS-444?style=flat\&logo=nestjs)
+| Si tu equipo necesita… | Puedo entregar… |
+| --- | --- |
+| Resolver un fallo en un formulario Angular | Un caso reproducible, la corrección y una prueba para evitar que vuelva a ocurrir. |
+| Pasar de Figma a una interfaz funcional | Componentes adaptables a móvil y escritorio, con estados de carga, error y confirmación. |
+| Unificar pantallas que usan controles distintos | Una biblioteca de componentes con estilos compartidos, ejemplos y guía de integración. |
+| Conectar una interfaz con una API | El flujo integrado en Angular, validaciones y, si hace falta, un endpoint en NestJS. |
 
-### Base de Datos & Cloud
+## Proyectos que puedes probar
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-444?style=flat\&logo=postgresql)
-![Firebase](https://img.shields.io/badge/Firebase-444?style=flat\&logo=firebase)
-![Azure](https://img.shields.io/badge/Azure-444?style=flat\&logo=microsoft-azure)
+### [OpenIIS UI](https://ui.openiis.org/) · Sistema de diseño
 
-### Diseño & Creatividad (UI/UX)
+La biblioteca reúne **25 componentes Angular** que se pueden importar por separado. Por ejemplo, un formulario puede usar un selector con búsqueda sin tener que incorporar toda la biblioteca.
 
-![Figma](https://img.shields.io/badge/Figma-444?style=flat\&logo=figma)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-444?style=flat\&logo=adobexd)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-444?style=flat\&logo=adobe-photoshop)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-444?style=flat\&logo=adobe-illustrator)
+[Explorar componentes](https://github.com/Alexiisart/openiis-ui/tree/master/projects/openiis/src/lib) · [Ver el selector con búsqueda](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-### Gestión & Metodologías
+### [Checkliist](https://checkliist.openiis.org/) · Gestión de tareas
 
-![Agile](https://img.shields.io/badge/Agile-444?style=flat\&logo=scrumalliance)
-![Scrum](https://img.shields.io/badge/Scrum-444?style=flat\&logo=scrum)
-![Jira](https://img.shields.io/badge/Jira-444?style=flat\&logo=jira)
+Desarrollé la interfaz en Angular con almacenamiento local. Prueba a crear una lista, arrastrar una subtarea y volver a cargar la página. También puedes exportar la lista a PDF o texto.
 
-### Herramientas & DevOps
+[Ver el código](https://github.com/Alexiisart/checklist) · [Abrir la aplicación](https://checkliist.openiis.org/)
 
-![Git](https://img.shields.io/badge/Git-444?style=flat\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-444?style=flat\&logo=github)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-444?style=flat\&logo=azure-devops)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-444?style=flat\&logo=bitbucket)
-![Postman](https://img.shields.io/badge/Postman-444?style=flat\&logo=postman)
-![WordPress](https://img.shields.io/badge/WordPress-444?style=flat\&logo=wordpress)
+## Experiencia en Seguros Reservas
 
-</div>
+- **[Cotizador de viajes](https://viajes.segurosreservas.com/)** — Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra en Angular, con componentes reutilizables y conexión a las APIs.
+- **[Cotizador de vehículos](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle)** — Diseñé la interfaz y desarrollé buena parte del frontend para seleccionar un vehículo y comparar primas.
+- **[Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)** — Implementé formularios para gestionar clientes, pólizas y cotizaciones. El portal requiere acceso.
 
----
+<details>
+<summary>Otros proyectos y herramientas</summary>
 
-# ✨ Proyectos Destacados
+Desarrollé componentes y servicios para **Seguros Reservas UI**, participé en la interfaz de **enlaces de pago** y diseñé la experiencia de acceso del **portal de inicio de sesión único (SSO)**.
 
-## Cotizador de Viajes – Seguros Reservas
+Antes trabajé en diseño gráfico y desarrollo web para el **Instituto Dominicano de las Telecomunicaciones (INDOTEL)**.
 
-**(Ene. 2026 – Mar. 2026)**
+- **Frontend y diseño** — Angular, TypeScript, RxJS, Sass, React y Figma.
+- **Backend y datos** — NestJS, C#, .NET, PostgreSQL y Firebase.
+- **Entrega** — Git, GitHub, Azure DevOps y Postman.
 
-> Plataforma digital para cotización y adquisición de seguros de viaje. Diseñé la interfaz y desarrollé gran parte del front-end en Angular, enfocándome en experiencia de usuario, componentes reutilizables e integración con APIs para ofrecer un flujo rápido, seguro y responsive.
-
-🔗 https://viajes.segurosreservas.com/
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `UX/UI`
+</details>
 
 ---
 
-## Link de Pago – Seguros Reservas
-
-**(Oct. 2025 – Dic. 2025)**
-
-> Sistema de generación de enlaces de pago seguros para pólizas. Participé en el diseño UX/UI y desarrollo front-end en Angular, integrando validaciones de seguridad, tokens encriptados y APIs de pago para garantizar una experiencia rápida y confiable.
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `APIs` `Seguridad`
-
----
-
-## Cotizador de Vehículos – Seguros Reservas
-
-**(Mar. 2025 – Oct. 2025)**
-
-> Plataforma orientada a clientes para la comparación transparente de primas. Diseñé la interfaz y desarrollé gran parte del front-end en Angular. Mi enfoque en UX/UI e integración con APIs permitió una experiencia fluida y confiable desde cualquier dispositivo.
-
-🔗 https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `UX/UI`
-
----
-
-## Seguros Reservas UI
-
-**(Jul. 2025 – Sept. 2025)**
-
-> Biblioteca de componentes reutilizables para el ecosistema digital de Seguros Reservas. Diseñé y desarrollé componentes, servicios y arquitectura modular para unificar la UI, mejorar el rendimiento y acelerar el desarrollo de nuevas aplicaciones.
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `Design System`
-
----
-
-## Portal SSO – Seguros Reservas
-
-**(Ene. 2025 – Mar. 2025)**
-
-> Sistema de autenticación centralizada enfocado en accesibilidad, seguridad y experiencia de usuario. Diseñé la interfaz y desarrollé gran parte del front-end integrando APIs de autenticación y validaciones avanzadas.
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `Integración API`
-
----
-
-## Portal de Intermediarios – Seguros Reservas
-
-**(Sep. 2024 – Ene. 2025)**
-
-> Plataforma empresarial para corredores y agentes. Transformé procesos complejos en flujos simples mediante formularios inteligentes, componentes reutilizables e integración con APIs para pólizas, clientes y cotizaciones.
-
-🔗 https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `.NET`
-
----
-
-## OpenIIS UI Library
-
-> Biblioteca de componentes UI reutilizables que estandariza el ecosistema visual de OpenIIS. Participé en la arquitectura modular, design tokens y patrones reutilizables para garantizar escalabilidad y consistencia visual.
-
-🔗 https://ui.openiis.org
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `Design System`
-
----
-
-## Checkliist
-
-> Herramienta colaborativa de tareas diseñada para funcionar incluso sin conexión. Desarrollé funcionalidades front-end enfocadas en rendimiento, experiencia minimalista y manejo local de datos usando Local Storage.
-
-🔗 https://tinyurl.com/ypnmkfq5
-
-**Aptitudes destacadas:** `Angular` `TypeScript` `Local Storage`
+**República Dominicana · UTC−4** &nbsp; · &nbsp; [pguillenlar@gmail.com](mailto:pguillenlar@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
