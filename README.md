@@ -28,6 +28,10 @@ Si se cotizan 12 unidades y se empacan 8, ¿cuántas quedan por entregar? Esta d
 
 [Ver el resultado](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/packing.svg) · [Revisar las pruebas](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
 
+### [El lago Powell en dos cifras](https://github.com/Alexiisart/Alexiisart/tree/main/examples/lake-powell) · Visualización de datos
+
+Cuando los sedimentos se acumulan, la superficie de un embalse puede cambiar poco aunque se reduzca su capacidad. Este gráfico compara ambas medidas a partir de datos del Servicio Geológico de EE. UU. e incluye los cálculos.
+
 ### [Diseño gráfico](https://www.behance.net/alexiisguillen1) · Behance
 
 Mi experiencia en el **Instituto Dominicano de las Telecomunicaciones (INDOTEL)** incluye diseño gráfico y desarrollo web. En Behance puedes consultar mi portafolio visual.

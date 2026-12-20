@@ -28,6 +28,10 @@ If a customer orders 12 units and the warehouse packs 8, how many are left to sh
 
 [See the result](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/packing.svg) · [Read the tests](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
 
+### [Lake Powell in two numbers](https://github.com/Alexiisart/Alexiisart/tree/main/examples/lake-powell) · Data visualization
+
+How can a reservoir lose storage while its shoreline barely shifts? This illustrated comparison uses USGS survey data and includes the calculations behind both bars.
+
 ### [Graphic design](https://www.behance.net/alexiisguillen1) · Behance
 
 My work at the **Dominican Telecommunications Institute (INDOTEL)** included graphic design and web development. My visual portfolio is on Behance.
