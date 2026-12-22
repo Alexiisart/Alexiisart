@@ -22,6 +22,12 @@ Tell me which process you want to improve and what a good result looks like. I�
 
 ## Samples and projects
 
+### [From cabin to booking](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg) · Branding and web design
+
+A family of four wants to spend two nights in Constanza. Will everyone fit, and what will the stay cost? This Spanish-language concept puts capacity, dates and the total in Dominican pesos on one screen. The brand and rates are fictional.
+
+[Request a website review](mailto:pguillenlar@gmail.com?subject=Website%20review&body=Public%20URL%3A%20%0AWhat%20visitors%20should%20be%20able%20to%20do%3A%20) · I can trace the steps from the menu to a booking and redesign the screen where visitors need more clarity.
+
 ### [From quote to packing list](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing) · API and automation
 
 If a customer orders 12 units and the warehouse packs 8, how many are left to ship? This demo calculates the balance by line, flags missing customs codes and keeps prices off the packing list. All data is fictional.
