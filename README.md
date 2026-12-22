@@ -22,6 +22,12 @@ Cuéntame qué proceso quieres mejorar y qué resultado necesitas. Te propondré
 
 ## Muestras y proyectos
 
+### [De la cabaña a la reserva](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg) · Marca y diseño web en RD
+
+Una familia de cuatro quiere pasar dos noches en Constanza. ¿Caben todos y cuánto pagarían en total? [Esta ficha de ejemplo](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg) reúne capacidad, fechas, impuestos y precio en pesos dominicanos. La marca y las tarifas son ficticias.
+
+[Solicitar una revisión de mi web](mailto:pguillenlar@gmail.com?subject=Revisi%C3%B3n%20de%20mi%20web&body=Enlace%20p%C3%BAblico%3A%20%0AAcci%C3%B3n%20que%20quiero%20facilitar%3A%20) · Puedo revisar cómo se llega desde el menú hasta la reserva y rediseñar la pantalla donde surgen dudas.
+
 ### [De cotización a lista de empaque](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing) · API y automatización
 
 Si se cotizan 12 unidades y se empacan 8, ¿cuántas quedan por entregar? Esta demostración calcula el saldo por partida, marca códigos aduaneros faltantes y excluye los precios de la lista de empaque. Usa datos ficticios.
