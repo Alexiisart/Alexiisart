@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580" role="img" aria-labelledby="t d">
+<title id="t">Niebla Alta · Propuesta de reserva para una cabaña ficticia</title>
+<desc id="d">Una cabaña de montaña en Constanza para cuatro personas. Dos noches a 5800 pesos suman 11600 pesos con impuestos incluidos. Se indica que falta confirmar disponibilidad.</desc>
+<defs>
+<clipPath id="frame"><rect x="34" y="34" width="1052" height="512" rx="24"/></clipPath>
+<path id="pine" d="M0 0 -13 36 -7 33 -23 65 -14 61 -31 96 -5 90 -5 116 5 116 5 90 31 96 14 61 23 65 7 33 13 36Z"/>
+</defs>
+<path fill="#e7e2d7" d="M0 0h1120v580H0z"/>
+<g clip-path="url(#frame)" font-family="DejaVu Sans,sans-serif">
+<path fill="#fffcf3" d="M34 34h1052v512H34z"/>
+<path fill="#f1cba2" d="M34 34h489v512H34z"/>
+<circle fill="#fff6ca" cx="389" cy="185" r="63"/>
+<path fill="#bb8d72" d="M34 254 145 160 232 224 276 213 384 278 523 181V546H34Z"/>
+<path fill="#708478" d="M34 214 123 276 168 260 244 321 438 202 523 240V546H34Z"/>
+<path fill="#355a4e" d="M34 285 206 336 450 278 523 314V546H34Z"/>
+<g fill="#25483e">
+<use href="#pine" x="93" y="217"/><use href="#pine" transform="translate(52 149) scale(1.9)"/><use href="#pine" transform="translate(451 187) scale(1.6)"/><use href="#pine" x="412" y="271"/>
+</g>
+<path fill="#d38a4a" d="M127 427 232 277 340 427Z"/>
+<path fill="#81492f" d="M332 427 410 386V330H300Z"/>
+<path fill="#173c34" d="M230 260 345 252 430 361 339 433Z"/>
+<path fill="none" stroke="#ffe5ac" stroke-width="9" d="M109 439 231 266 349 436"/>
+<path fill="#ffda88" stroke="#4b382d" stroke-width="6" d="M179 415V369L231 299 282 369V415Z"/>
+<path fill="none" stroke="#614030" stroke-width="5" d="M231 300V417 M180 369H282 M206 370V415 M257 370V415"/>
+<path fill="#173c34" d="M34 368Q179 454 354 403L523 361V560H34Z"/>
+<path fill="#bc7447" d="M197 418Q321 453 142 489L92 546H271Q221 508 271 495Q373 442 240 418Z"/>
+<g fill="#0e302b"><use href="#pine" transform="translate(462 244) scale(2.42)"/><use href="#pine" transform="translate(101 320) scale(1.7)"/><use href="#pine" transform="translate(41 275) scale(2.6)"/><use href="#pine" transform="translate(392 389) scale(1.6)"/></g>
+<g fill="#133e35">
+<path stroke="#133e35" stroke-width="4" fill="none" d="M75 103 95 72 114 103 M96 103 110 83 124 103"/>
+<text x="140" y="103" font-family="DejaVu Serif,serif" font-size="33">Niebla Alta</text>
+<text x="574" y="91" font-size="15" letter-spacing="2.5" font-weight="bold">CONSTANZA  /  RD</text>
+<text x="1035" y="91" font-size="13" text-anchor="end" letter-spacing="1">MARCA FICTICIA</text>
+<text x="572" y="155" font-family="DejaVu Serif,serif" font-size="43">Cabaña El Pinar</text>
+<text x="575" y="195" font-size="20">Hasta 4 personas · 2 habitaciones</text>
+<path stroke="#c8cec4" d="M574 225H1034 M574 313H1034 M803 247V293"/>
+<g font-size="14" letter-spacing="2" font-weight="bold"><text x="574" y="257">LLEGADA</text><text x="831" y="257">SALIDA</text></g>
+<g font-size="22"><text x="574" y="289">15 ene 2027</text><text x="831" y="289">17 ene 2027</text></g>
+<text x="574" y="359" font-size="19">2 noches × RD$5,800</text>
+<text x="1035" y="360" font-size="29" text-anchor="end" font-weight="bold">RD$11,600</text>
+<text x="574" y="394" font-size="17">Impuestos incluidos · Disponibilidad por confirmar</text>
+<rect x="574" y="433" width="460" height="68" rx="12"/>
+<text x="603" y="476" fill="white" font-size="21" font-weight="bold">Consultar disponibilidad</text>
+<path stroke="#f6d7a9" stroke-width="3" fill="none" d="M971 467h30m-12-12 12 12-12 12"/>
+</g></g></svg>
