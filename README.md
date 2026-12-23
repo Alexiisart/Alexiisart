@@ -66,7 +66,7 @@ En **INDOTEL** combiné diseño gráfico y desarrollo web. [Ver mi trabajo de di
 
 <!-- feed -->
 
-Repositorios recientes · [openiis-ui](https://github.com/Alexiisart/openiis-ui) · [checklist](https://github.com/Alexiisart/checklist)
+Repositorios recientes · [checklist](https://github.com/Alexiisart/checklist) · [openiis-ui](https://github.com/Alexiisart/openiis-ui)
 
 Contribuciones integradas · [Alexiisart/openiis-ui #4](https://github.com/Alexiisart/openiis-ui/pull/4) · [Alexiisart/openiis-ui #3](https://github.com/Alexiisart/openiis-ui/pull/3) · [Alexiisart/openiis-ui #2](https://github.com/Alexiisart/openiis-ui/pull/2)
 

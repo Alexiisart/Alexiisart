@@ -66,7 +66,7 @@ At **INDOTEL**, the Dominican Telecommunications Institute, I worked in graphic 
 
 <!-- feed -->
 
-Recently updated · [openiis-ui](https://github.com/Alexiisart/openiis-ui) · [checklist](https://github.com/Alexiisart/checklist)
+Recently updated · [checklist](https://github.com/Alexiisart/checklist) · [openiis-ui](https://github.com/Alexiisart/openiis-ui)
 
 Merged pull requests · [Alexiisart/openiis-ui #4](https://github.com/Alexiisart/openiis-ui/pull/4) · [Alexiisart/openiis-ui #3](https://github.com/Alexiisart/openiis-ui/pull/3) · [Alexiisart/openiis-ui #2](https://github.com/Alexiisart/openiis-ui/pull/2)
 
