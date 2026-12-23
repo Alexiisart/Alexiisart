@@ -1,10 +1,10 @@
-[![Alexiis Guillen · Senior software engineer and designer · Dominican Republic](./assets/nudo.webp)](https://alexiisdev.framer.website/?lang=en)
+[![Alexiis Guillen · Senior software engineer and designer · Dominican Republic](./assets/alexiis.svg)](https://alexiisdev.framer.website/?lang=en)
 
-**[Interactive portfolio](https://alexiisdev.framer.website/?lang=en)** · [Español](https://github.com/Alexiisart) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Email](mailto:pguillenlar@gmail.com)
+**[Portfolio](https://alexiisdev.framer.website/?lang=en)** · [OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · [Checkliist](https://github.com/Alexiisart/checklist) · [Español](https://github.com/Alexiisart) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Email](mailto:pguillenlar@gmail.com)
 
 I’m **Pedro Alexis Guillen Lar**, a senior software engineer, designer and founder of **OpenIIS**. I’ve spent more than seven years building software from the Dominican Republic.
 
-I’m interested in what happens between screens. When someone compares two insurance policies, for example, the insurer’s rules determine which options they can choose. My job is to turn those rules into code and make the differences clear at a glance.
+
 
 <a name="projects"></a>
 
@@ -12,11 +12,15 @@ I’m interested in what happens between screens. When someone compares two insu
 
 ## 01 · Public code
 
+[![OpenIIS UI · Find Italy and select it with the keyboard](./assets/ui.svg)](https://ui.openiis.org/)
+
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Angular components**
 
 I build a library of Angular components that developers can import individually. The searchable dropdown lets people find an option by name or description and navigate the results with a keyboard.
 
 [Explore the library](https://ui.openiis.org/) · [Inspect the search filter](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [Public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
+
+[![Checkliist · Turn text into three tasks](./assets/checkliist.svg)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Offline checklists**
 
@@ -29,6 +33,8 @@ I designed and built the Angular interface. Create a list, move a subtask and re
 ## 02 · Seguros Reservas and Dominican Customs
 
 [![Vehicle insurance, ALDO, travel insurance and the broker portal · View case studies](./assets/obras.webp)](https://alexiisdev.framer.website/?lang=en#seleccion)
+
+I’m interested in what happens between screens. When someone compares two insurance policies, for example, the insurer’s rules determine which options they can choose. My job is to turn those rules into code and make the differences clear at a glance.
 
 At **Seguros Reservas**, I led Angular interface development, reviewed code and worked with the backend and database teams.
 
@@ -52,6 +58,23 @@ At **INDOTEL**, the Dominican Telecommunications Institute, I worked in graphic 
 - **Services and data** · C#, .NET, NestJS, Python, SQL Server, PostgreSQL, MongoDB and Firebase.
 - **Automation and delivery** · n8n, Docker, Azure, Azure DevOps, Git, GitHub and Bitbucket.
 - **Product design** · Figma and Framer.
+
+<details>
+<summary>Public repository activity</summary>
+
+![OpenIIS UI · Checkliist](./assets/activity-en.svg)
+
+<!-- feed -->
+
+Recently updated · [openiis-ui](https://github.com/Alexiisart/openiis-ui) · [checklist](https://github.com/Alexiisart/checklist)
+
+Merged pull requests · [Alexiisart/openiis-ui #4](https://github.com/Alexiisart/openiis-ui/pull/4) · [Alexiisart/openiis-ui #3](https://github.com/Alexiisart/openiis-ui/pull/3) · [Alexiisart/openiis-ui #2](https://github.com/Alexiisart/openiis-ui/pull/2)
+
+<!-- /feed -->
+
+[Public activity](./scripts/activity.py) · [OpenIIS UI](https://github.com/Alexiisart/openiis-ui/commits/master/) · [Checkliist](https://github.com/Alexiisart/checklist/commits/main/)
+
+</details>
 
 ## Let’s talk
 

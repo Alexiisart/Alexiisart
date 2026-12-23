@@ -1,0 +1,25 @@
+name: Public portfolio activity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/activity.py, .github/workflows/activity.yml]
+  schedule:
+    - cron: '23 12 * * 1'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/activity.py
+      - name: Save public activity only when changed
+        run: |
+          git add README.md README.en.md assets/activity.svg assets/activity-en.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public project activity'
+          git push

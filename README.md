@@ -1,10 +1,10 @@
-[![Alexiis Guillen · Ingeniero de software sénior y diseñador · República Dominicana](./assets/nudo.webp)](https://alexiisdev.framer.website/)
+[![Alexiis Guillen · Ingeniero de software sénior y diseñador · República Dominicana](./assets/alexiis.svg)](https://alexiisdev.framer.website/)
 
-**[Portafolio interactivo](https://alexiisdev.framer.website/)** · [English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Contacto](mailto:pguillenlar@gmail.com)
+**[Portafolio](https://alexiisdev.framer.website/)** · [OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · [Checkliist](https://github.com/Alexiisart/checklist) · [English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Contacto](mailto:pguillenlar@gmail.com)
 
 Soy **Pedro Alexis Guillen Lar**, ingeniero de software sénior, diseñador y fundador de **OpenIIS**. Llevo más de siete años desarrollando software desde República Dominicana.
 
-Me interesa lo que pasa entre una pantalla y otra. Cuando alguien compara dos pólizas, por ejemplo, las reglas del seguro determinan qué opciones puede elegir. Mi trabajo es traducir esas reglas en código y hacer que las diferencias se entiendan de un vistazo.
+
 
 <a name="proyectos"></a>
 
@@ -12,11 +12,15 @@ Me interesa lo que pasa entre una pantalla y otra. Cuando alguien compara dos p�
 
 ## 01 · Proyectos con código público
 
+[![OpenIIS UI · Buscar Italia y seleccionarla con el teclado](./assets/ui.svg)](https://ui.openiis.org/)
+
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Componentes para Angular**
 
 Desarrollo una biblioteca de componentes que puedes importar por separado. En el selector con búsqueda, el usuario puede encontrar una opción por su nombre o descripción y recorrer los resultados con el teclado.
 
 [Explorar la biblioteca](https://ui.openiis.org/) · [Ver el selector](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
+
+[![Checkliist · Convertir texto en tres tareas](./assets/checkliist.svg)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Listas sin conexión**
 
@@ -29,6 +33,8 @@ Diseñé y desarrollé la interfaz en Angular. Crea una lista, mueve una subtare
 ## 02 · Seguros Reservas y Aduanas
 
 [![Vehículos, ALDO, viajes y portal de intermediarios · Ver casos en el portafolio](./assets/obras.webp)](https://alexiisdev.framer.website/#seleccion)
+
+Me interesa lo que pasa entre una pantalla y otra. Cuando alguien compara dos pólizas, por ejemplo, las reglas del seguro determinan qué opciones puede elegir. Mi trabajo es traducir esas reglas en código y hacer que las diferencias se entiendan de un vistazo.
 
 En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé código y trabajé con los equipos de backend y bases de datos.
 
@@ -52,6 +58,23 @@ En **INDOTEL** combiné diseño gráfico y desarrollo web. [Ver mi trabajo de di
 - **Servicios y datos** · C#, .NET, NestJS, Python, SQL Server, PostgreSQL, MongoDB y Firebase.
 - **Automatización y entrega** · n8n, Docker, Azure, Azure DevOps, Git, GitHub y Bitbucket.
 - **Diseño de producto** · Figma y Framer.
+
+<details>
+<summary>Actividad de los repositorios públicos</summary>
+
+![OpenIIS UI · Checkliist](./assets/activity.svg)
+
+<!-- feed -->
+
+Repositorios recientes · [openiis-ui](https://github.com/Alexiisart/openiis-ui) · [checklist](https://github.com/Alexiisart/checklist)
+
+Contribuciones integradas · [Alexiisart/openiis-ui #4](https://github.com/Alexiisart/openiis-ui/pull/4) · [Alexiisart/openiis-ui #3](https://github.com/Alexiisart/openiis-ui/pull/3) · [Alexiisart/openiis-ui #2](https://github.com/Alexiisart/openiis-ui/pull/2)
+
+<!-- /feed -->
+
+[Actividad pública](./scripts/activity.py) · [OpenIIS UI](https://github.com/Alexiisart/openiis-ui/commits/master/) · [Checkliist](https://github.com/Alexiisart/checklist/commits/main/)
+
+</details>
 
 ## Hablemos
 
