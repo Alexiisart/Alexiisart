@@ -45,4 +45,12 @@ En el **Instituto Dominicano de las Telecomunicaciones (INDOTEL)** trabajé en d
 
 ---
 
-**[Solicitar una propuesta](mailto:pguillenlar@gmail.com?subject=Proyecto%20con%20Pedro%20Alexis&body=Hola%2C%20Pedro.%0A%0A%C2%BFQu%C3%A9%20necesitamos%20resolver%3F%0A%0A%C2%BFQu%C3%A9%20deber%C3%ADa%20poder%20hacer%20el%20usuario%3F%0A%0AFecha%20objetivo%20y%20presupuesto%20aproximado%20%28si%20los%20hay%29%0A)** · Cuéntame qué tarea quieres simplificar y qué resultado necesitas. Puedo proponerte un primer entregable con precio y plazo.
+### Piloto UX para cotizaciones desde el móvil
+
+¿Tus clientes tienen que preguntar por WhatsApp qué datos enviar para cotizar? Diseño una pantalla móvil que les muestra qué completar y cómo enviar la solicitud. Recibes un PDF anotado con una revisión, sin programación.
+
+**Precio estimado de RD$4,500.** El primer borrador estará listo en tres días hábiles tras acordar el alcance y recibir los materiales y el anticipo.
+
+Se paga **50% de anticipo y 50% al aprobar**, por transferencia local en República Dominicana. [Escríbeme para consultar el piloto](mailto:pguillenlar@gmail.com?subject=Consulta%20piloto%20UX%20cotizaciones%20-%20RD4500&body=Hola%2C%20Pedro.%0A%0AQuisiera%20consultar%20el%20piloto%20UX.%20Esta%20es%20la%20URL%20p%C3%BAblica%20de%20la%20p%C3%A1gina%20a%20revisar%20%28sin%20datos%20privados%29%3A%20).
+
+Para otros proyectos, [cuéntame qué tarea quieres simplificar y qué resultado necesitas](mailto:pguillenlar@gmail.com?subject=Proyecto%20con%20Pedro%20Alexis&body=Hola%2C%20Pedro.%0A%0A%C2%BFQu%C3%A9%20necesitamos%20resolver%3F%0A%0A%C2%BFQu%C3%A9%20deber%C3%ADa%20poder%20hacer%20el%20usuario%3F%0A%0AFecha%20objetivo%20y%20presupuesto%20aproximado%20%28si%20los%20hay%29%0A).
