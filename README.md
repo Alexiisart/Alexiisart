@@ -50,7 +50,7 @@ También desarrollé componentes y servicios compartidos para **Seguros Reservas
 
 En la **Dirección General de Aduanas** participé junto al equipo en el desarrollo de **ALDO**, el asistente virtual que orienta a la ciudadanía en la [web de Aduanas](https://www.aduanas.gob.do/) y en el canal oficial de WhatsApp.
 
-En **INDOTEL** combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
+En **[INDOTEL](https://indotel.gob.do)** combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
 
 ## 03 · Stack
 
