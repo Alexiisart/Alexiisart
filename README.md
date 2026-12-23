@@ -40,7 +40,7 @@ En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé 
 
 | Producto | Mi aportación |
 | --- | --- |
-| [Seguro de vehículos](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle) | Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas. |
+| [Seguro de vehículos](https://autos.segurosreservas.com/#/select-vehicle) | Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas. |
 | [Seguro de viajes](https://viajes.segurosreservas.com/) | Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs. |
 | [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado. |
 
