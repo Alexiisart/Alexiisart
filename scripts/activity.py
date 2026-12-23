@@ -1,11 +1,18 @@
 """Public GitHub data only. No credentials required."""
 import json
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
+import os
 from pathlib import Path
 from html import escape
 
+def github(url, timeout):
+    request = Request(url)
+    if os.getenv("GITHUB_ACTIONS") == "true":
+        request.add_header("Authorization", "Bearer " + os.environ["GH_TOKEN"])
+    return urlopen(request, timeout=timeout)
+
 def api(path):
-    with urlopen('https://api.github.com/repos/Alexiisart/' + path,timeout=25) as r:
+    with github('https://api.github.com/repos/Alexiisart/' + path,timeout=25) as r:
         return json.load(r)
 
 def project(repo, label, branch):
@@ -45,9 +52,9 @@ if __name__=='__main__':
 def highlights():
     # Only public metadata. Avoid reflecting user-generated titles in Markdown.
     import re
-    with urlopen('https://api.github.com/users/Alexiisart/repos?sort=pushed&per_page=100', timeout=25) as response:
+    with github('https://api.github.com/users/Alexiisart/repos?sort=pushed&per_page=100', timeout=25) as response:
         repos = [r for r in json.load(response) if not r['private'] and not r['fork'] and not r['archived'] and r['name'].lower()!='alexiisart'][:3]
-    with urlopen('https://api.github.com/search/issues?q=author:Alexiisart+is:pr+is:merged+is:public&sort=updated&per_page=3',timeout=25) as response:
+    with github('https://api.github.com/search/issues?q=author:Alexiisart+is:pr+is:merged+is:public&sort=updated&per_page=3',timeout=25) as response:
         pulls=json.load(response)['items']
     rows=[]
     for repo in repos:
