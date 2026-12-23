@@ -41,7 +41,7 @@ At **Seguros Reservas**, I led Angular interface development, reviewed code and 
 | Product | My contribution |
 | --- | --- |
 | [Vehicle insurance](https://autos.segurosreservas.com/#/select-vehicle) | Designed the experience and built much of the interface for selecting a vehicle and comparing premiums. |
-| [Travel insurance](https://viajes.segurosreservas.com/) | Designed the interface and built much of the quote and purchase flow using reusable components and API integrations. |
+| [Travel insurance](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas) | Designed the interface and built much of the quote and purchase flow using reusable components and API integrations. |
 | [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Built forms for managing clients, policies and quotes. Authorized access required. |
 
 I also built shared components and services for **Seguros Reservas UI**, designed the single sign-on experience and contributed to the payment link interface.
