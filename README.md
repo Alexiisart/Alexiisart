@@ -1,76 +1,71 @@
-[English version](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) · [Diseño en Behance](https://www.behance.net/alexiisguillen1) · [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+![Pedro Alexis Guillen Lar · Senior Full-Stack Engineer & Designer · Dominican Republic](./assets/harbor.svg)
 
-![Pedro Alexis Guillen Lar · Senior Full Stack Developer · APIs, automatización, datos y diseño](./assets/header.svg)
+[English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) &nbsp; · &nbsp; [Aduanas](https://github.com/Alexiisart#user-content-aduanas) &nbsp; · &nbsp; [Muestras y proyectos](https://github.com/Alexiisart#user-content-muestras-y-proyectos) &nbsp; · &nbsp; [Seguros Reservas](https://github.com/Alexiisart#user-content-seguros-reservas) &nbsp; · &nbsp; [Behance](https://www.behance.net/alexiisguillen1) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
 
-Desarrollo software y diseño productos digitales. Si tu equipo copia los mismos datos entre formularios, hojas de cálculo y documentos, puedo conectar esos pasos y automatizar las comprobaciones. Tengo **más de 7 años de experiencia** y fundé **OpenIIS**.
+Soy **Pedro Alexis Guillen Lar**, desarrollador full stack, diseñador y fundador de **OpenIIS**. Llevo más de siete años trabajando en software. Me interesa especialmente lo que ocurre entre una pantalla y otra, desde que alguien pide una cotización hasta que recibe una póliza o confirma un pago.
 
-**[Pedir una cotización por correo ↗](mailto:pguillenlar@gmail.com?subject=Cotizaci%C3%B3n%20de%20proyecto&body=Hola%20Alexis%2C%0A%0AQuiero%20resolver%20lo%20siguiente%3A%20%0AEnlace%20o%20ejemplo%20p%C3%BAblico%3A%20%0AFecha%20objetivo%3A%20)**  
-Cuéntame qué proceso quieres mejorar y qué resultado necesitas. Te propondré un primer entregable con precio y plazo.
+**[Cuéntame tu proyecto ↗](mailto:pguillenlar@gmail.com?subject=Proyecto%20con%20Pedro%20Alexis&body=Hola%2C%20Pedro.%0A%0A%C2%BFQu%C3%A9%20necesitamos%20resolver%3F%0A%0A%C2%BFQu%C3%A9%20deber%C3%ADa%20poder%20hacer%20el%20usuario%3F%0A%0AFecha%20objetivo%20y%20presupuesto%20aproximado%20%28si%20los%20hay%29%0A)** &nbsp; · &nbsp; [pguillenlar@gmail.com](mailto:pguillenlar@gmail.com) &nbsp; · &nbsp; República Dominicana · UTC−4
 
-## ¿En qué puedo ayudarte?
+## Aduanas
 
-| Necesidad | Entregable |
-| --- | --- |
-| Conectar dos sistemas | Una API o integración con validaciones, manejo de errores y ejemplos de uso. |
-| Evitar la doble captura de datos | Un flujo que lee los datos una vez, genera documentos y señala registros incompletos. |
-| Detectar diferencias entre reportes | Una consulta SQL o un script que identifica duplicados, faltantes y diferencias de importe. |
-| Diseñar una marca o un producto | Identidad visual, piezas gráficas o un prototipo navegable en Figma, según el proyecto. |
-| Mejorar una aplicación existente | Una revisión de código, una corrección con pruebas o componentes reutilizables en Angular. |
+En la **Dirección General de Aduanas de la República Dominicana (DGA)** participé en dos proyectos que conectan servicios públicos y tecnología.
 
-**Backend y datos** · NestJS, C#, .NET, PostgreSQL y Firebase  
-**Aplicaciones y diseño** · Angular, TypeScript, RxJS, React, Figma y Adobe
+- **ALDO, asistente virtual.** Participé en el desarrollo del asistente disponible en la [web de Aduanas](https://www.aduanas.gob.do/) y en su canal oficial de WhatsApp.
+- **APIs de pago.** Contribuí al desarrollo de las interfaces que permiten integrar pagos en los servicios de Aduanas.
+
+El código institucional es privado. Para mostrar cómo abordo un problema de pagos, preparé una [demo independiente de conciliación](https://github.com/Alexiisart/Alexiisart/tree/main/examples/payment-reconciliation) con datos ficticios.
 
 ## Muestras y proyectos
 
-### [De la cabaña a la reserva](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg) · Marca y diseño web en RD
+### [De cotización a lista de empaque](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing)
 
-Una familia de cuatro quiere pasar dos noches en Constanza. ¿Caben todos y cuánto pagarían en total? [Esta ficha de ejemplo](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg) reúne capacidad, fechas, impuestos y precio en pesos dominicanos. La marca y las tarifas son ficticias.
+Una línea de la cotización pide 12 unidades y el almacén empaca 8. La API calcula las 4 pendientes, señala qué artículos requieren un código aduanero y genera una lista sin precios para el almacén.
 
-[Solicitar una revisión de mi web](mailto:pguillenlar@gmail.com?subject=Revisi%C3%B3n%20de%20mi%20web&body=Enlace%20p%C3%BAblico%3A%20%0AAcci%C3%B3n%20que%20quiero%20facilitar%3A%20) · Puedo revisar cómo se llega desde el menú hasta la reserva y rediseñar la pantalla donde surgen dudas.
+[![Ejemplo de despacho. De 18 unidades cotizadas en total, 10 se empacan y quedan 8 pendientes.](./examples/quote-to-packing/packing.svg)](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing)
 
-### [De cotización a lista de empaque](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing) · API y automatización
+[Ejecutar la API](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing#run-locally) · [Ver el resultado JSON](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/result.json) · [Leer las pruebas](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
 
-Si se cotizan 12 unidades y se empacan 8, ¿cuántas quedan por entregar? Esta demostración calcula el saldo por partida, marca códigos aduaneros faltantes y excluye los precios de la lista de empaque. Usa datos ficticios.
+### [Conciliación de pagos](https://github.com/Alexiisart/Alexiisart/tree/main/examples/payment-reconciliation)
 
-[Ver el resultado](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/packing.svg) · [Revisar las pruebas](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
+¿Un recibo de RD$849.99 corresponde a una orden de RD$850.00? El ejemplo detecta la diferencia de un centavo y separa recibos faltantes, órdenes desconocidas y referencias repetidas. Puedes cambiar los importes y ejecutar las seis pruebas sin conectar una cuenta.
 
-### [El lago Powell en dos cifras](https://github.com/Alexiisart/Alexiisart/tree/main/examples/lake-powell) · Visualización de datos
+[Probar con datos ficticios](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/demo.mjs) · [Revisar el algoritmo](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/reconcile.mjs) · [Ver las pruebas](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/reconcile.test.mjs)
 
-Cuando los sedimentos se acumulan, la superficie de un embalse puede cambiar poco aunque se reduzca su capacidad. Este gráfico compara ambas medidas a partir de datos del Servicio Geológico de EE. UU. e incluye los cálculos.
+### [Niebla Alta · De la cabaña a la reserva](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg)
 
-### [Diseño gráfico](https://www.behance.net/alexiisguillen1) · Behance
+Una familia de cuatro busca alojamiento en Constanza. Diseñé una ficha que responde de un vistazo si caben todos y cuánto pagarían por dos noches, impuestos incluidos. La marca y las tarifas son ficticias.
 
-Mi experiencia en el **Instituto Dominicano de las Telecomunicaciones (INDOTEL)** incluye diseño gráfico y desarrollo web. En Behance puedes consultar mi portafolio visual.
+[![Vista de la ficha de Niebla Alta con capacidad, fechas y total de la reserva.](./examples/reservas/cabana.svg)](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg)
 
-### [OpenIIS UI](https://ui.openiis.org/) · Sistema de diseño
+### Productos y datos
 
-La biblioteca reúne **25 componentes Angular** que se pueden importar por separado. Por ejemplo, un formulario puede usar un selector con búsqueda sin tener que incorporar toda la biblioteca.
+| Proyecto | Qué puedes probar |
+| --- | --- |
+| **[OpenIIS UI](https://ui.openiis.org/)** | Explora 25 componentes Angular con importaciones individuales. Revisa el [selector con búsqueda](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) y la [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts). |
+| **[Checkliist](https://checkliist.openiis.org/)** | Crea una lista, arrastra una subtarea y recarga. La interfaz Angular conserva los cambios localmente y exporta a PDF o texto. [Código](https://github.com/Alexiisart/checklist) |
+| **[El lago Powell en dos cifras](https://github.com/Alexiisart/Alexiisart/tree/main/examples/lake-powell)** | Compara la pérdida de capacidad y la de superficie a la misma elevación. El [gráfico](https://github.com/Alexiisart/Alexiisart/blob/main/examples/lake-powell/capacity.svg) y los cálculos usan datos del Servicio Geológico de EE. UU. |
 
-[Explorar componentes](https://github.com/Alexiisart/openiis-ui/tree/master/projects/openiis/src/lib) · [Ver el selector con búsqueda](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
+## Seguros Reservas
 
-### [Checkliist](https://checkliist.openiis.org/) · Gestión de tareas
+Lideré el desarrollo de interfaces en Angular, revisé código y colaboré con el equipo de backend y bases de datos.
 
-Desarrollé la interfaz en Angular con almacenamiento local. Prueba a crear una lista, arrastrar una subtarea y volver a cargar la página. También puedes exportar la lista a PDF o texto.
+| Producto | Mi participación |
+| --- | --- |
+| [Cotizador de viajes](https://viajes.segurosreservas.com/) | Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra, con componentes reutilizables e integración de APIs. |
+| [Cotizador de vehículos](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle) | Diseñé la experiencia y desarrollé buena parte de la interfaz para elegir un vehículo y comparar primas. |
+| [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) · Requiere acceso | Implementé formularios para gestionar clientes, pólizas y cotizaciones. |
+| Seguros Reservas UI | Desarrollé componentes y servicios compartidos. |
+| Enlaces de pago | Participé en la interfaz de los enlaces de cobro. |
+| Inicio de sesión único (SSO) | Diseñé la experiencia de acceso al portal. |
 
-[Ver el código](https://github.com/Alexiisart/checklist) · [Abrir la aplicación](https://checkliist.openiis.org/)
+## Diseño y desarrollo
 
-## Experiencia en Seguros Reservas
+En el **Instituto Dominicano de las Telecomunicaciones (INDOTEL)** trabajé en diseño gráfico y desarrollo web. [Ver mi portafolio visual en Behance ↗](https://www.behance.net/alexiisguillen1)
 
-Además de liderar el desarrollo de interfaces en Angular, participo en revisiones de código y apoyo al equipo en tareas de backend y bases de datos.
-
-- **[Cotizador de viajes](https://viajes.segurosreservas.com/)** — Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra en Angular, con componentes reutilizables y conexión a las APIs.
-- **[Cotizador de vehículos](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle)** — Diseñé la interfaz y desarrollé buena parte del frontend para seleccionar un vehículo y comparar primas.
-- **[Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)** — Implementé formularios para gestionar clientes, pólizas y cotizaciones. El portal requiere acceso.
-
-<details>
-<summary>Otros proyectos y herramientas</summary>
-
-Desarrollé componentes y servicios para **Seguros Reservas UI**, participé en la interfaz de **enlaces de pago** y diseñé la experiencia de acceso del **portal de inicio de sesión único (SSO)**.
-
-- **Entrega** — Git, GitHub, Azure DevOps y Postman.
-
-</details>
+- **Interfaces** · Angular, React, TypeScript, RxJS, Figma y Adobe.
+- **Servicios y datos** · NestJS, C#, .NET, PostgreSQL y Firebase.
+- **Entrega** · Git, GitHub, Azure DevOps y Postman.
 
 ---
 
-**República Dominicana · UTC−4** &nbsp; · &nbsp; [pguillenlar@gmail.com](mailto:pguillenlar@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+**[Solicitar una propuesta](mailto:pguillenlar@gmail.com?subject=Proyecto%20con%20Pedro%20Alexis&body=Hola%2C%20Pedro.%0A%0A%C2%BFQu%C3%A9%20necesitamos%20resolver%3F%0A%0A%C2%BFQu%C3%A9%20deber%C3%ADa%20poder%20hacer%20el%20usuario%3F%0A%0AFecha%20objetivo%20y%20presupuesto%20aproximado%20%28si%20los%20hay%29%0A)** · Cuéntame qué tarea quieres simplificar y qué resultado necesitas. Puedo proponerte un primer entregable con precio y plazo.

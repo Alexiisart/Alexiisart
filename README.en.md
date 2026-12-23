@@ -1,76 +1,71 @@
-[Versión en español](https://github.com/Alexiisart) · [Design on Behance](https://www.behance.net/alexiisguillen1) · [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+![Pedro Alexis Guillen Lar · Senior Full-Stack Engineer & Designer · Dominican Republic](./assets/harbor.svg)
 
-![Pedro Alexis Guillen Lar · Senior Full Stack Developer · APIs, automation, data and design](./assets/header.svg)
+[Español](https://github.com/Alexiisart) &nbsp; · &nbsp; [Customs](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md#user-content-customs) &nbsp; · &nbsp; [Demos and projects](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md#user-content-demos-and-projects) &nbsp; · &nbsp; [Seguros Reservas](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md#user-content-seguros-reservas) &nbsp; · &nbsp; [Behance](https://www.behance.net/alexiisguillen1) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
 
-I build software and design digital products. If your team keeps copying the same details across forms, spreadsheets and documents, I can connect those steps and automate the checks. I have **7+ years of experience** and founded **OpenIIS**.
+I’m **Pedro Alexis Guillen Lar**, a full-stack developer, designer and founder of **OpenIIS**. I’ve worked in software for over seven years. I’m particularly interested in what happens between screens, from a customer requesting a quote to receiving a policy or confirming a payment.
 
-**[Request a project quote ↗](mailto:pguillenlar@gmail.com?subject=Project%20quote&body=Hi%20Alexis%2C%0A%0AI%20need%20help%20with%3A%20%0APublic%20example%20or%20link%3A%20%0ATarget%20date%3A%20)**  
-Tell me which process you want to improve and what a good result looks like. I’ll propose a first deliverable with a price and timeline.
+**[Tell me about your project ↗](mailto:pguillenlar@gmail.com?subject=Project%20inquiry%20for%20Pedro%20Alexis&body=Hi%20Pedro%2C%0A%0AWhat%20problem%20are%20we%20solving%3F%0A%0AWhat%20should%20the%20user%20be%20able%20to%20do%3F%0A%0ATarget%20date%20and%20budget%2C%20if%20known%0A)** &nbsp; · &nbsp; [pguillenlar@gmail.com](mailto:pguillenlar@gmail.com) &nbsp; · &nbsp; Dominican Republic · UTC−4
 
-## What I can deliver
+## Customs
 
-| Your goal | What you get |
+At the **Dominican Republic’s General Directorate of Customs (DGA)**, I contributed to two projects that connect public services and technology.
+
+- **ALDO, virtual assistant.** I helped develop the assistant available on the [Customs website](https://www.aduanas.gob.do/) and its official WhatsApp channel.
+- **Payment APIs.** I contributed to the development of APIs for integrating payments into customs services.
+
+The agency’s code is private. To illustrate how I approach a payments problem, I built a [standalone reconciliation demo](https://github.com/Alexiisart/Alexiisart/tree/main/examples/payment-reconciliation) with fictional data.
+
+## Demos and projects
+
+### [From quote to packing list](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing)
+
+One line calls for 12 units and the warehouse packs 8. This API calculates the 4 outstanding units, flags missing customs codes and generates a packing list without prices.
+
+[![Sample dispatch. Of 18 units quoted across all lines, 10 are packed and 8 remain.](./examples/quote-to-packing/packing.svg)](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing)
+
+[Run the API](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing#run-locally) · [JSON output](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/result.json) · [Read the tests](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
+
+### [Payment reconciliation](https://github.com/Alexiisart/Alexiisart/tree/main/examples/payment-reconciliation)
+
+Does a receipt for RD$849.99 match an order for RD$850.00? The demo catches the one-centavo difference and separates missing receipts, unknown orders and repeated references. Change the inputs and run six tests without connecting a payment account.
+
+[Sample data](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/demo.mjs) · [Algorithm](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/reconcile.mjs) · [Tests](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/reconcile.test.mjs)
+
+### [Niebla Alta · From cabin to booking](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg)
+
+A family of four wants to stay in Constanza. I designed a booking card that shows whether everyone fits and what two nights cost including taxes. The brand and rates are fictional.
+
+[![Niebla Alta booking card with capacity, dates and total price.](./examples/reservas/cabana.svg)](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg)
+
+### Products and data
+
+| Project | What to try |
 | --- | --- |
-| Connect two systems | An API or integration with validation, error handling and usage examples. |
-| Enter information once | A workflow that generates documents and flags incomplete records from a single data source. |
-| Reconcile two reports | A SQL query or script that flags duplicates, missing records and discrepancies in amounts. |
-| Design a brand or product | A visual identity, graphic assets or a clickable Figma prototype tailored to the project. |
-| Improve an existing app | A code review, a tested fix or reusable Angular components. |
+| **[OpenIIS UI](https://ui.openiis.org/)** | Explore 25 individually importable Angular components. Inspect the [searchable dropdown](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) and [public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts). |
+| **[Checkliist](https://checkliist.openiis.org/)** | Create a list, drag a subtask and refresh. The Angular interface saves changes locally and exports to PDF or text. [Source](https://github.com/Alexiisart/checklist) |
+| **[Lake Powell in two numbers](https://github.com/Alexiisart/Alexiisart/tree/main/examples/lake-powell)** | Compare the drop in storage capacity with the loss of surface area at the same elevation. The [chart](https://github.com/Alexiisart/Alexiisart/blob/main/examples/lake-powell/capacity.svg) and calculations use USGS data. |
 
-**Backend and data** · NestJS, C#, .NET, PostgreSQL and Firebase  
-**Applications and design** · Angular, TypeScript, RxJS, React, Figma and Adobe
+## Seguros Reservas
 
-## Samples and projects
+I led Angular interface development, reviewed code and supported the team with backend and database work.
 
-### [From cabin to booking](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg) · Branding and web design
+| Product | My contribution |
+| --- | --- |
+| [Travel insurance](https://viajes.segurosreservas.com/) | Designed the interface and built much of the quote and purchase flow, including reusable components and API integrations. |
+| [Vehicle insurance](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle) | Designed the experience and built much of the interface for selecting a vehicle and comparing premiums. |
+| [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) · Sign-in required | Built forms to manage clients, policies and quotes. |
+| Seguros Reservas UI | Developed shared components and services. |
+| Payment links | Contributed to the payment link interface. |
+| Single sign-on (SSO) | Designed the portal sign-in experience. |
 
-A family of four wants to spend two nights in Constanza. Will everyone fit, and what will the stay cost? This Spanish-language concept puts capacity, dates and the total in Dominican pesos on one screen. The brand and rates are fictional.
+## Design and development
 
-[Request a website review](mailto:pguillenlar@gmail.com?subject=Website%20review&body=Public%20URL%3A%20%0AWhat%20visitors%20should%20be%20able%20to%20do%3A%20) · I can trace the steps from the menu to a booking and redesign the screen where visitors need more clarity.
+I worked on graphic design and web development at the **Dominican Telecommunications Institute (INDOTEL)**. [View my design portfolio on Behance ↗](https://www.behance.net/alexiisguillen1)
 
-### [From quote to packing list](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing) · API and automation
-
-If a customer orders 12 units and the warehouse packs 8, how many are left to ship? This demo calculates the balance by line, flags missing customs codes and keeps prices off the packing list. All data is fictional.
-
-[See the result](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/packing.svg) · [Read the tests](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
-
-### [Lake Powell in two numbers](https://github.com/Alexiisart/Alexiisart/tree/main/examples/lake-powell) · Data visualization
-
-How can a reservoir lose storage while its shoreline barely shifts? This illustrated comparison uses USGS survey data and includes the calculations behind both bars.
-
-### [Graphic design](https://www.behance.net/alexiisguillen1) · Behance
-
-My work at the **Dominican Telecommunications Institute (INDOTEL)** included graphic design and web development. My visual portfolio is on Behance.
-
-### [OpenIIS UI](https://ui.openiis.org/) · Design system
-
-The library includes **25 standalone Angular components**. A form can import a searchable dropdown without pulling in the entire component set.
-
-[Browse the components](https://github.com/Alexiisart/openiis-ui/tree/master/projects/openiis/src/lib) · [Inspect the searchable dropdown](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) · [Public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
-
-### [Checkliist](https://checkliist.openiis.org/) · Task management
-
-I built the Angular interface with local storage. Create a list, drag a subtask into place and reload the page to see the saved order. You can also export a list as a PDF or text file.
-
-[Read the code](https://github.com/Alexiisart/checklist) · [Open the app](https://checkliist.openiis.org/)
-
-## Insurance products at Seguros Reservas
-
-I lead Angular frontend work, review code and support the team with backend and database tasks.
-
-- **[Travel insurance](https://viajes.segurosreservas.com/)** — I designed the interface and built much of the Angular quote and purchase flow, including reusable components and API integrations.
-- **[Vehicle insurance](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle)** — I designed the interface and built much of the frontend for selecting a vehicle and comparing premiums.
-- **[Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)** — I implemented forms to manage clients, policies and quotes. Sign-in required.
-
-<details>
-<summary>More projects and tools</summary>
-
-I developed components and services for **Seguros Reservas UI**, contributed to the **payment link** interface and designed the user experience for the **single sign-on portal**.
-
-- **Delivery** — Git, GitHub, Azure DevOps and Postman.
-
-</details>
+- **Interfaces** · Angular, React, TypeScript, RxJS, Figma and Adobe.
+- **Services and data** · NestJS, C#, .NET, PostgreSQL and Firebase.
+- **Delivery** · Git, GitHub, Azure DevOps and Postman.
 
 ---
 
-**Dominican Republic · UTC−4** &nbsp; · &nbsp; [pguillenlar@gmail.com](mailto:pguillenlar@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+**[Request a proposal](mailto:pguillenlar@gmail.com?subject=Project%20inquiry%20for%20Pedro%20Alexis&body=Hi%20Pedro%2C%0A%0AWhat%20problem%20are%20we%20solving%3F%0A%0AWhat%20should%20the%20user%20be%20able%20to%20do%3F%0A%0ATarget%20date%20and%20budget%2C%20if%20known%0A)** · Tell me which task you want to simplify and how you’ll measure success. I can suggest a first deliverable with a price and timeline.

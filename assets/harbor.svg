@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
+<title id="title">Pedro Alexis Guillen Lar — Senior full-stack engineer &amp; designer</title>
+<desc id="desc">Dominican Republic. APIs, web, data and design. A container ship entering an illustrated Caribbean harbor at dusk.</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#071926"/><stop offset=".47" stop-color="#0a2839"/><stop offset="1" stop-color="#18566a"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe3a1"/><stop offset="1" stop-color="#ff6947"/></linearGradient>
+ <linearGradient id="sea" x2=".3" y2="1"><stop stop-color="#0f5361"/><stop offset="1" stop-color="#061c2c"/></linearGradient>
+ <pattern id="ribs" patternUnits="userSpaceOnUse" width="6" height="20"><path stroke="#102138" opacity=".28" stroke-width="2" d="M3 1v18"/></pattern>
+ <pattern id="lights" width="18" height="16" patternUnits="userSpaceOnUse"><path stroke="#80e6cf" stroke-width="4" d="M2 4h6M11 12h3"/></pattern>
+ <clipPath id="frame"><rect width="1200" height="360" rx="22"/></clipPath>
+ <style>@media(prefers-reduced-motion:no-preference){.ship{animation:sail 15s ease-in-out infinite alternate}.pilot{animation:pulse 3s ease-in-out infinite}}@keyframes sail{to{transform:translate(28px,0)}}@keyframes pulse{50%{opacity:.25}}</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="360" fill="url(#sky)"/>
+<g fill="none" stroke="#7fe6d8" opacity=".17"><circle cx="959" cy="169" r="147"/><circle cx="959" cy="169" r="191"/><circle cx="959" cy="169" r="245"/><path d="M668 169h532M959 0v336" stroke-dasharray="3 7"/></g>
+<circle cx="959" cy="169" r="114" fill="url(#sun)"/>
+<path d="M826 143h106m92-31h113m-234 49h-95m153 36h153M855 211h92" stroke="#ffe5b4" opacity=".6" stroke-width="3" stroke-linecap="round"/>
+<path fill="#216277" d="M495 294l182-72 55 15 74-41 35 11 65-33 49 23 49-17 69 24 61-38 66 9v151H495Z"/>
+<path fill="#10394b" d="M602 274l74-28 56-3 50-20 70 6 83-16 42 13 81-18 63-12 79-5v100H602Z"/>
+<path fill="#091f30" d="M985 268v-37h35v-41h21v-11h22v33h22v-70h22v-11h10v11h10v85h13v-65h35v50h25v62Z"/>
+<path fill="url(#lights)" opacity=".55" d="M1024 194h14v31h-14zm67-44h27v72h-27zm54 19h22v57h-22z"/>
+<g stroke="#071e2b" stroke-linejoin="round" fill="none"><path stroke-width="8" d="M674 274l44-165 45 165m-72-73h53m-96-53h202"/><path stroke-width="3" d="M651 146l67-55 126 55m-126-55v61m-23 47 63 69m-18-69-63 69m133-118v27m14-27v27"/><path stroke-width="12" d="M791 148h42"/></g>
+<rect x="796" y="177" width="42" height="20" fill="#ff7957"/><rect x="796" y="177" width="42" height="20" fill="url(#ribs)"/>
+<circle class="pilot" cx="718" cy="91" r="4" fill="#ff916a"/>
+<path d="M739 59q7-4 14 3 7-10 17-9m-1 24q5-4 10 1 6-7 13-6" stroke="#d1fff1" fill="none" stroke-width="2.5"/>
+<path fill="#061b27" d="M526 287l161-29h138l26 17h349v33H526Z"/>
+<path fill="url(#sea)" d="M0 331l609-47 591-12v88H0Z"/>
+<path stroke="#62dcc8" opacity=".5" stroke-width="2" d="M569 305h131m385-16h105M940 337h82m-377-10h104m322-6h56m-110-13h150M223 343h267m-90-10h93m246 11h158"/>
+<g class="ship">
+<path fill="#061725" d="M723 267h248l36-9h68l-37 46H753Z"/>
+<path fill="#ff7054" d="M744 295h302l-8 9H753Z"/>
+<path fill="#fbf4de" d="M757 267v-33h-6v-12h52v12h-7v33Z"/>
+<path d="M759 228h36m-30 13h20m-13-20v-24" stroke="#10394b" stroke-width="5"/>
+<path d="M773 198h13l-3 4 3 4h-13" fill="#ff7857"/>
+<path stroke-width="18" d="M804 256h54m64 0h54m-112-21h52" stroke="#ff825c"/>
+<path stroke-width="18" d="M804 235h54m6 21h52m6-21h54" stroke="#3bbcae"/>
+<path stroke-width="18" d="M864 214h52m66 36h44" stroke="#ffc270"/>
+<path fill="url(#ribs)" d="M804 224h60v-20h52v20h60v42H804zm178 16h44v20h-44Z"/>
+<path stroke="#ffda93" stroke-width="4" d="M1004 276h6m7 0h6m7 0h6"/>
+<path stroke="#9af1d8" stroke-linecap="round" stroke-width="3" d="M704 305h335m-319 8h51m99 2h144"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="#77e5cd" font-family="monospace" font-size="20" font-weight="bold"><text x="55" y="66" letter-spacing="3">ALEXIISART   /   DOMINICAN REPUBLIC</text></g>
+<text x="50" y="149" fill="#f6f4e9" font-size="75" font-weight="bold" letter-spacing="-3">Pedro Alexis</text>
+<text x="50" y="223" fill="#f6f4e9" font-size="75" font-weight="bold" letter-spacing="-3">Guillen Lar<tspan fill="#ff805c">.</tspan></text>
+<text x="55" y="278" font-size="28" fill="#c7f3eb">Senior Full-Stack Engineer &amp; Designer</text>
+</g></g></svg>
