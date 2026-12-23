@@ -50,7 +50,7 @@ I also built shared components and services for **Seguros Reservas UI**, designe
 
 At the **Dominican Customs Authority**, I helped the team develop **ALDO**, a virtual assistant that answers questions on the [Customs website](https://www.aduanas.gob.do/) and its official WhatsApp channel.
 
-At **INDOTEL**, the Dominican Telecommunications Institute, I worked in graphic design and web development. [See my design work on Behance](https://www.behance.net/alexiisguillen1)
+At **[INDOTEL](https://indotel.gob.do)**, the Dominican Telecommunications Institute, I worked in graphic design and web development. [See my design work on Behance](https://www.behance.net/alexiisguillen1)
 
 ## 03 · Stack
 
