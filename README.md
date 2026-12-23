@@ -1,51 +1,64 @@
-![Pedro Alexis Guillen Lar · Senior Full-Stack Engineer & Designer · Dominican Republic](./assets/harbor.svg)
+[![Alexiis Guillen · Ingeniero de software sénior y diseñador · República Dominicana](./assets/nudo.webp)](https://alexiisdev.framer.website/)
 
-[English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) &nbsp; · &nbsp; [Aduanas](https://github.com/Alexiisart#user-content-aduanas) &nbsp; · &nbsp; [Proyectos](https://github.com/Alexiisart#user-content-proyectos) &nbsp; · &nbsp; [Seguros Reservas](https://github.com/Alexiisart#user-content-seguros-reservas) &nbsp; · &nbsp; [Behance](https://www.behance.net/alexiisguillen1) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+**[Portafolio interactivo](https://alexiisdev.framer.website/)** · [English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Contacto](mailto:pguillenlar@gmail.com)
 
-Soy **Pedro Alexis Guillen Lar**, desarrollador full stack, diseñador y fundador de **OpenIIS**. Llevo más de siete años trabajando en software. Me interesa especialmente lo que ocurre entre una pantalla y otra, desde que alguien pide una cotización hasta que recibe una póliza o confirma un pago.
+Soy **Pedro Alexis Guillen Lar**, ingeniero de software sénior, diseñador y fundador de **OpenIIS**. Llevo más de siete años desarrollando software desde República Dominicana.
 
-**[Cuéntame tu proyecto ↗](mailto:pguillenlar@gmail.com?subject=Proyecto%20con%20Pedro%20Alexis&body=Hola%2C%20Pedro.%0A%0A%C2%BFQu%C3%A9%20necesitamos%20resolver%3F%0A%0A%C2%BFQu%C3%A9%20deber%C3%ADa%20poder%20hacer%20el%20usuario%3F%0A%0AFecha%20objetivo%20y%20presupuesto%20aproximado%20%28si%20los%20hay%29%0A)** &nbsp; · &nbsp; [pguillenlar@gmail.com](mailto:pguillenlar@gmail.com) &nbsp; · &nbsp; República Dominicana · UTC−4
+Me interesa lo que pasa entre una pantalla y otra. Cuando alguien compara dos pólizas, por ejemplo, las reglas del seguro determinan qué opciones puede elegir. Mi trabajo es traducir esas reglas en código y hacer que las diferencias se entiendan de un vistazo.
 
-## Aduanas
-
-En la **Dirección General de Aduanas de la República Dominicana (DGA)** participé en dos proyectos que conectan servicios públicos y tecnología.
-
-- **ALDO, asistente virtual.** Participé en el desarrollo del asistente disponible en la [web de Aduanas](https://www.aduanas.gob.do/) y en su canal oficial de WhatsApp.
-- **APIs de pago.** Contribuí al desarrollo de las interfaces que permiten integrar pagos en los servicios de Aduanas.
+<a name="proyectos"></a>
 
 <a name="muestras-y-proyectos"></a>
 
-## Proyectos
+## 01 · Proyectos con código público
 
-| Proyecto | Qué puedes probar |
+**[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Componentes para Angular**
+
+Desarrollo una biblioteca de componentes que puedes importar por separado. En el selector con búsqueda, el usuario puede encontrar una opción por su nombre o descripción y recorrer los resultados con el teclado.
+
+[Explorar la biblioteca](https://ui.openiis.org/) · [Ver el selector](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
+
+**[Checkliist](https://github.com/Alexiisart/checklist) · Listas sin conexión**
+
+Diseñé y desarrollé la interfaz en Angular. Crea una lista, mueve una subtarea y recarga la página. Los cambios se guardan en tu dispositivo. Para llevarte una copia, puedes exportarla a texto o PDF.
+
+[Probar Checkliist](https://checkliist.openiis.org/) · [Ver cómo se genera el PDF](https://github.com/Alexiisart/checklist/blob/main/src/app/services/export/pdf-export.service.ts)
+
+<a name="seguros-reservas"></a>
+
+## 02 · Seguros Reservas y Aduanas
+
+[![Vehículos, ALDO, viajes y portal de intermediarios · Ver casos en el portafolio](./assets/obras.webp)](https://alexiisdev.framer.website/#seleccion)
+
+En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé código y trabajé con los equipos de backend y bases de datos.
+
+| Producto | Mi aportación |
 | --- | --- |
-| **[OpenIIS UI](https://ui.openiis.org/)** | Explora 25 componentes Angular con importaciones individuales. Revisa el [selector con búsqueda](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) y la [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts). |
-| **[Checkliist](https://checkliist.openiis.org/)** | Crea una lista, arrastra una subtarea y recarga. La interfaz Angular conserva los cambios localmente y exporta a PDF o texto. [Código](https://github.com/Alexiisart/checklist) |
+| [Seguro de vehículos](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle) | Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas. |
+| [Seguro de viajes](https://viajes.segurosreservas.com/) | Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs. |
+| [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado. |
 
-## Seguros Reservas
+También desarrollé componentes y servicios compartidos para **Seguros Reservas UI**, diseñé la experiencia de inicio de sesión único y contribuí a la interfaz de enlaces de pago.
 
-Lideré el desarrollo de interfaces en Angular, revisé código y colaboré con el equipo de backend y bases de datos.
+<a name="aduanas"></a>
 
-| Producto | Mi participación |
-| --- | --- |
-| [Cotizador de viajes](https://viajes.segurosreservas.com/) | Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra, con componentes reutilizables e integración de APIs. |
-| [Cotizador de vehículos](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle) | Diseñé la experiencia y desarrollé buena parte de la interfaz para elegir un vehículo y comparar primas. |
-| [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) · Requiere acceso | Implementé formularios para gestionar clientes, pólizas y cotizaciones. |
-| Seguros Reservas UI | Desarrollé componentes y servicios compartidos. |
-| Enlaces de pago | Participé en la interfaz de los enlaces de cobro. |
-| Inicio de sesión único (SSO) | Diseñé la experiencia de acceso al portal. |
+En la **Dirección General de Aduanas** participé junto al equipo en el desarrollo de **ALDO**, el asistente virtual que orienta a la ciudadanía en la [web de Aduanas](https://www.aduanas.gob.do/) y en el canal oficial de WhatsApp.
 
-## Diseño y desarrollo
+En **INDOTEL** combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
 
-En el **Instituto Dominicano de las Telecomunicaciones (INDOTEL)** trabajé en diseño gráfico y desarrollo web. [Ver mi portafolio visual en Behance ↗](https://www.behance.net/alexiisguillen1)
+## 03 · Stack
 
-- **Interfaces** · Angular, React, TypeScript, RxJS, Figma y Adobe.
-- **Servicios y datos** · NestJS, C#, .NET, PostgreSQL y Firebase.
-- **Entrega** · Git, GitHub, Azure DevOps y Postman.
+- **Interfaces** · Angular, React, TypeScript, JavaScript, RxJS, HTML, CSS, Tailwind CSS y Bootstrap.
+- **Servicios y datos** · C#, .NET, NestJS, Python, SQL Server, PostgreSQL, MongoDB y Firebase.
+- **Automatización y entrega** · n8n, Docker, Azure, Azure DevOps, Git, GitHub y Bitbucket.
+- **Diseño de producto** · Figma y Framer.
 
----
+## Hablemos
 
-### Piloto UX para cotizaciones desde el móvil
+¿Buscas un ingeniero para tu equipo o tienes un producto en mente? [Escríbeme a pguillenlar@gmail.com](mailto:pguillenlar@gmail.com?subject=Proyecto%20o%20colaboraci%C3%B3n).
+
+<details>
+<summary>Servicio de diseño UX para cotizaciones desde el móvil</summary>
 
 ¿Tus clientes tienen que preguntar por WhatsApp qué datos enviar para cotizar? Diseño una pantalla móvil que les muestra qué completar y cómo enviar la solicitud. Recibes un PDF anotado con una revisión, sin programación.
 
@@ -53,4 +66,4 @@ En el **Instituto Dominicano de las Telecomunicaciones (INDOTEL)** trabajé en d
 
 Se paga **50% de anticipo y 50% al aprobar**, por transferencia local en República Dominicana. [Escríbeme para consultar el piloto](mailto:pguillenlar@gmail.com?subject=Consulta%20piloto%20UX%20cotizaciones%20-%20RD4500&body=Hola%2C%20Pedro.%0A%0AQuisiera%20consultar%20el%20piloto%20UX.%20Esta%20es%20la%20URL%20p%C3%BAblica%20de%20la%20p%C3%A1gina%20a%20revisar%20%28sin%20datos%20privados%29%3A%20).
 
-Para otros proyectos, [cuéntame qué tarea quieres simplificar y qué resultado necesitas](mailto:pguillenlar@gmail.com?subject=Proyecto%20con%20Pedro%20Alexis&body=Hola%2C%20Pedro.%0A%0A%C2%BFQu%C3%A9%20necesitamos%20resolver%3F%0A%0A%C2%BFQu%C3%A9%20deber%C3%ADa%20poder%20hacer%20el%20usuario%3F%0A%0AFecha%20objetivo%20y%20presupuesto%20aproximado%20%28si%20los%20hay%29%0A).
+</details>

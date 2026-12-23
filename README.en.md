@@ -1,48 +1,58 @@
-![Pedro Alexis Guillen Lar · Senior Full-Stack Engineer & Designer · Dominican Republic](./assets/harbor.svg)
+[![Alexiis Guillen · Senior software engineer and designer · Dominican Republic](./assets/nudo.webp)](https://alexiisdev.framer.website/?lang=en)
 
-[Español](https://github.com/Alexiisart) &nbsp; · &nbsp; [Customs](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md#user-content-customs) &nbsp; · &nbsp; [Projects](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md#user-content-projects) &nbsp; · &nbsp; [Seguros Reservas](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md#user-content-seguros-reservas) &nbsp; · &nbsp; [Behance](https://www.behance.net/alexiisguillen1) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+**[Interactive portfolio](https://alexiisdev.framer.website/?lang=en)** · [Español](https://github.com/Alexiisart) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Email](mailto:pguillenlar@gmail.com)
 
-I’m **Pedro Alexis Guillen Lar**, a full-stack developer, designer and founder of **OpenIIS**. I’ve worked in software for over seven years. I’m particularly interested in what happens between screens, from a customer requesting a quote to receiving a policy or confirming a payment.
+I’m **Pedro Alexis Guillen Lar**, a senior software engineer, designer and founder of **OpenIIS**. I’ve spent more than seven years building software from the Dominican Republic.
 
-**[Tell me about your project ↗](mailto:pguillenlar@gmail.com?subject=Project%20inquiry%20for%20Pedro%20Alexis&body=Hi%20Pedro%2C%0A%0AWhat%20problem%20are%20we%20solving%3F%0A%0AWhat%20should%20the%20user%20be%20able%20to%20do%3F%0A%0ATarget%20date%20and%20budget%2C%20if%20known%0A)** &nbsp; · &nbsp; [pguillenlar@gmail.com](mailto:pguillenlar@gmail.com) &nbsp; · &nbsp; Dominican Republic · UTC−4
+I’m interested in what happens between screens. When someone compares two insurance policies, for example, the insurer’s rules determine which options they can choose. My job is to turn those rules into code and make the differences clear at a glance.
 
-## Customs
+<a name="projects"></a>
 
-At the **Dominican Republic’s General Directorate of Customs (DGA)**, I contributed to two projects that connect public services and technology.
+<a name="samples-and-projects"></a>
 
-- **ALDO, virtual assistant.** I helped develop the assistant available on the [Customs website](https://www.aduanas.gob.do/) and its official WhatsApp channel.
-- **Payment APIs.** I contributed to the development of APIs for integrating payments into customs services.
+## 01 · Public code
 
-<a name="demos-and-projects"></a>
+**[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Angular components**
 
-## Projects
+I build a library of Angular components that developers can import individually. The searchable dropdown lets people find an option by name or description and navigate the results with a keyboard.
 
-| Project | What to try |
-| --- | --- |
-| **[OpenIIS UI](https://ui.openiis.org/)** | Explore 25 individually importable Angular components. Inspect the [searchable dropdown](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) and [public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts). |
-| **[Checkliist](https://checkliist.openiis.org/)** | Create a list, drag a subtask and refresh. The Angular interface saves changes locally and exports to PDF or text. [Source](https://github.com/Alexiisart/checklist) |
+[Explore the library](https://ui.openiis.org/) · [Inspect the search filter](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [Public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-## Seguros Reservas
+**[Checkliist](https://github.com/Alexiisart/checklist) · Offline checklists**
 
-I led Angular interface development, reviewed code and supported the team with backend and database work.
+I designed and built the Angular interface. Create a list, move a subtask and reload the page. Your changes stay on your device. You can also export a copy as plain text or PDF.
+
+[Try Checkliist](https://checkliist.openiis.org/) · [See how PDF export works](https://github.com/Alexiisart/checklist/blob/main/src/app/services/export/pdf-export.service.ts)
+
+<a name="seguros-reservas"></a>
+
+## 02 · Seguros Reservas and Dominican Customs
+
+[![Vehicle insurance, ALDO, travel insurance and the broker portal · View case studies](./assets/obras.webp)](https://alexiisdev.framer.website/?lang=en#seleccion)
+
+At **Seguros Reservas**, I led Angular interface development, reviewed code and worked with the backend and database teams.
 
 | Product | My contribution |
 | --- | --- |
-| [Travel insurance](https://viajes.segurosreservas.com/) | Designed the interface and built much of the quote and purchase flow, including reusable components and API integrations. |
 | [Vehicle insurance](https://app.segurosreservas.com/VehiclesQuoter/#/select-vehicle) | Designed the experience and built much of the interface for selecting a vehicle and comparing premiums. |
-| [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) · Sign-in required | Built forms to manage clients, policies and quotes. |
-| Seguros Reservas UI | Developed shared components and services. |
-| Payment links | Contributed to the payment link interface. |
-| Single sign-on (SSO) | Designed the portal sign-in experience. |
+| [Travel insurance](https://viajes.segurosreservas.com/) | Designed the interface and built much of the quote and purchase flow using reusable components and API integrations. |
+| [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Built forms for managing clients, policies and quotes. Authorized access required. |
 
-## Design and development
+I also built shared components and services for **Seguros Reservas UI**, designed the single sign-on experience and contributed to the payment link interface.
 
-I worked on graphic design and web development at the **Dominican Telecommunications Institute (INDOTEL)**. [View my design portfolio on Behance ↗](https://www.behance.net/alexiisguillen1)
+<a name="customs"></a>
 
-- **Interfaces** · Angular, React, TypeScript, RxJS, Figma and Adobe.
-- **Services and data** · NestJS, C#, .NET, PostgreSQL and Firebase.
-- **Delivery** · Git, GitHub, Azure DevOps and Postman.
+At the **Dominican Customs Authority**, I helped the team develop **ALDO**, a virtual assistant that answers questions on the [Customs website](https://www.aduanas.gob.do/) and its official WhatsApp channel.
 
----
+At **INDOTEL**, the Dominican Telecommunications Institute, I worked in graphic design and web development. [See my design work on Behance](https://www.behance.net/alexiisguillen1)
 
-**[Request a proposal](mailto:pguillenlar@gmail.com?subject=Project%20inquiry%20for%20Pedro%20Alexis&body=Hi%20Pedro%2C%0A%0AWhat%20problem%20are%20we%20solving%3F%0A%0AWhat%20should%20the%20user%20be%20able%20to%20do%3F%0A%0ATarget%20date%20and%20budget%2C%20if%20known%0A)** · Tell me which task you want to simplify and how you’ll measure success. I can suggest a first deliverable with a price and timeline.
+## 03 · Stack
+
+- **Interfaces** · Angular, React, TypeScript, JavaScript, RxJS, HTML, CSS, Tailwind CSS and Bootstrap.
+- **Services and data** · C#, .NET, NestJS, Python, SQL Server, PostgreSQL, MongoDB and Firebase.
+- **Automation and delivery** · n8n, Docker, Azure, Azure DevOps, Git, GitHub and Bitbucket.
+- **Product design** · Figma and Framer.
+
+## Let’s talk
+
+Hiring an engineer or planning a product? [Email me at pguillenlar@gmail.com](mailto:pguillenlar@gmail.com?subject=Project%20or%20collaboration).
