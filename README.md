@@ -1,6 +1,6 @@
 ![Pedro Alexis Guillen Lar · Senior Full-Stack Engineer & Designer · Dominican Republic](./assets/harbor.svg)
 
-[English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) &nbsp; · &nbsp; [Aduanas](https://github.com/Alexiisart#user-content-aduanas) &nbsp; · &nbsp; [Muestras y proyectos](https://github.com/Alexiisart#user-content-muestras-y-proyectos) &nbsp; · &nbsp; [Seguros Reservas](https://github.com/Alexiisart#user-content-seguros-reservas) &nbsp; · &nbsp; [Behance](https://www.behance.net/alexiisguillen1) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
+[English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) &nbsp; · &nbsp; [Aduanas](https://github.com/Alexiisart#user-content-aduanas) &nbsp; · &nbsp; [Proyectos](https://github.com/Alexiisart#user-content-proyectos) &nbsp; · &nbsp; [Seguros Reservas](https://github.com/Alexiisart#user-content-seguros-reservas) &nbsp; · &nbsp; [Behance](https://www.behance.net/alexiisguillen1) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alexiisart/)
 
 Soy **Pedro Alexis Guillen Lar**, desarrollador full stack, diseñador y fundador de **OpenIIS**. Llevo más de siete años trabajando en software. Me interesa especialmente lo que ocurre entre una pantalla y otra, desde que alguien pide una cotización hasta que recibe una póliza o confirma un pago.
 
@@ -13,37 +13,14 @@ En la **Dirección General de Aduanas de la República Dominicana (DGA)** partic
 - **ALDO, asistente virtual.** Participé en el desarrollo del asistente disponible en la [web de Aduanas](https://www.aduanas.gob.do/) y en su canal oficial de WhatsApp.
 - **APIs de pago.** Contribuí al desarrollo de las interfaces que permiten integrar pagos en los servicios de Aduanas.
 
-El código institucional es privado. Para mostrar cómo abordo un problema de pagos, preparé una [demo independiente de conciliación](https://github.com/Alexiisart/Alexiisart/tree/main/examples/payment-reconciliation) con datos ficticios.
+<a name="muestras-y-proyectos"></a>
 
-## Muestras y proyectos
-
-### [De cotización a lista de empaque](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing)
-
-Una línea de la cotización pide 12 unidades y el almacén empaca 8. La API calcula las 4 pendientes, señala qué artículos requieren un código aduanero y genera una lista sin precios para el almacén.
-
-[![Ejemplo de despacho. De 18 unidades cotizadas en total, 10 se empacan y quedan 8 pendientes.](./examples/quote-to-packing/packing.svg)](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing)
-
-[Ejecutar la API](https://github.com/Alexiisart/Alexiisart/tree/main/examples/quote-to-packing#run-locally) · [Ver el resultado JSON](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/result.json) · [Leer las pruebas](https://github.com/Alexiisart/Alexiisart/blob/main/examples/quote-to-packing/preview.test.mjs)
-
-### [Conciliación de pagos](https://github.com/Alexiisart/Alexiisart/tree/main/examples/payment-reconciliation)
-
-¿Un recibo de RD$849.99 corresponde a una orden de RD$850.00? El ejemplo detecta la diferencia de un centavo y separa recibos faltantes, órdenes desconocidas y referencias repetidas. Puedes cambiar los importes y ejecutar las seis pruebas sin conectar una cuenta.
-
-[Probar con datos ficticios](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/demo.mjs) · [Revisar el algoritmo](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/reconcile.mjs) · [Ver las pruebas](https://github.com/Alexiisart/Alexiisart/blob/main/examples/payment-reconciliation/reconcile.test.mjs)
-
-### [Niebla Alta · De la cabaña a la reserva](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg)
-
-Una familia de cuatro busca alojamiento en Constanza. Diseñé una ficha que responde de un vistazo si caben todos y cuánto pagarían por dos noches, impuestos incluidos. La marca y las tarifas son ficticias.
-
-[![Vista de la ficha de Niebla Alta con capacidad, fechas y total de la reserva.](./examples/reservas/cabana.svg)](https://github.com/Alexiisart/Alexiisart/blob/main/examples/reservas/cabana.svg)
-
-### Productos y datos
+## Proyectos
 
 | Proyecto | Qué puedes probar |
 | --- | --- |
 | **[OpenIIS UI](https://ui.openiis.org/)** | Explora 25 componentes Angular con importaciones individuales. Revisa el [selector con búsqueda](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts) y la [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts). |
 | **[Checkliist](https://checkliist.openiis.org/)** | Crea una lista, arrastra una subtarea y recarga. La interfaz Angular conserva los cambios localmente y exporta a PDF o texto. [Código](https://github.com/Alexiisart/checklist) |
-| **[El lago Powell en dos cifras](https://github.com/Alexiisart/Alexiisart/tree/main/examples/lake-powell)** | Compara la pérdida de capacidad y la de superficie a la misma elevación. El [gráfico](https://github.com/Alexiisart/Alexiisart/blob/main/examples/lake-powell/capacity.svg) y los cálculos usan datos del Servicio Geológico de EE. UU. |
 
 ## Seguros Reservas
 
