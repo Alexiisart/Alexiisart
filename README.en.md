@@ -82,9 +82,7 @@ The overview covers balances, cards, daily cash flow, spending by merchant and s
 
 ## 05 · [INDOTEL](https://indotel.gob.do) · Web development
 
-![Current INDOTEL public website, desktop and mobile](./assets/indotel.webp)
-
-*Current institutional website shown for context.*
+![INDOTEL · A country in tune. Dotted waves represent telecommunications signals.](./assets/indotel-sintonia.webp)
 
 I worked on graphic design and web development at the Dominican Telecommunications Institute. [See my design work on Behance](https://www.behance.net/alexiisguillen1)
 

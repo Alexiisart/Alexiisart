@@ -82,9 +82,7 @@ El resumen muestra saldos, tarjetas, flujo diario, gastos por comercio y fuentes
 
 ## 05 · [INDOTEL](https://indotel.gob.do) · Desarrollo web
 
-![Sitio público actual de INDOTEL en escritorio y móvil](./assets/indotel.webp)
-
-*Vista actual del sitio institucional como referencia.*
+![INDOTEL · Un país en sintonía. Ondas de puntos que representan señales de telecomunicaciones.](./assets/indotel-sintonia.webp)
 
 En el Instituto Dominicano de las Telecomunicaciones combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
 
