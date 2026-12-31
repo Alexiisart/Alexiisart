@@ -52,7 +52,29 @@ En la **Dirección General de Aduanas** participé junto al equipo en el desarro
 
 En **[INDOTEL](https://indotel.gob.do)** combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
 
-## 03 · Stack
+## 03 · Productos propios
+
+### [Pedly](https://pedlydo.app/) · Gestión comercial
+
+Un pedido puede empezar en WhatsApp, en el catálogo digital o en el mostrador. Pedly reúne los tres canales para que el comercio confirme cantidades, cobre y siga cada entrega.
+
+![Punto de venta, catálogo, cobro y ventas semanales de Pedly](./assets/pedly.webp)
+
+Desarrollé Pedly para conectar el punto de venta con el inventario. Cada venta actualiza las existencias y queda registrada para el cuadre de caja. El negocio también puede gestionar compras, cotizaciones, promociones, ventas a crédito y abonos.
+
+Los reportes reúnen ventas, gastos y cuentas por pagar. Pedly prepara los formatos para la DGII y contempla necesidades de las farmacias, como el control de lotes, vencimientos, recetas y ventas con seguro.
+
+### Pays · Finanzas personales · Proyecto personal de código cerrado
+
+Desarrollé Pays para saber cuánto puedo gastar después de cubrir mis compromisos. La aplicación, de acceso por invitación, importa los últimos tres meses de avisos bancarios de Gmail y revisa los nuevos cada cinco minutos. Registra ingresos, gastos y transferencias, aprende de las correcciones por comercio y separa los traspasos entre cuentas propias.
+
+![Resumen y presupuestos de Pays con datos ficticios](./assets/pays.webp)
+
+Pays admite registros manuales y comprobantes en imagen o PDF. Compara los movimientos con estados de cuenta en PDF, Excel o CSV para detectar duplicados y completar lo que falta. Convierte más de 60 monedas a pesos dominicanos con la tasa del día de cada operación.
+
+El resumen muestra saldos, tarjetas, flujo diario, gastos por comercio y fuentes de ingreso. Permite organizar pagos recurrentes, controlar presupuestos y recibir notificaciones, alertas al 80 % y 100 % y un resumen semanal. Calcula cuotas, amortización y saldos de préstamos, y recuerda vencimientos. El perfil financiero y los simuladores permiten comparar planes de pago, ahorro e inversión. Los reportes se pueden filtrar, guardar y exportar en PDF, Excel o CSV.
+
+## 04 · Stack
 
 - **Interfaces** · Angular, React, TypeScript, JavaScript, RxJS, HTML, CSS, Tailwind CSS y Bootstrap.
 - **Servicios y datos** · C#, .NET, NestJS, Python, SQL Server, PostgreSQL, MongoDB y Firebase.

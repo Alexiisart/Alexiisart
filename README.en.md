@@ -52,7 +52,29 @@ At the **Dominican Customs Authority**, I helped the team develop **ALDO**, a vi
 
 At **[INDOTEL](https://indotel.gob.do)**, the Dominican Telecommunications Institute, I worked in graphic design and web development. [See my design work on Behance](https://www.behance.net/alexiisguillen1)
 
-## 03 · Stack
+## 03 · Products I build
+
+### [Pedly](https://pedlydo.app/) · Retail management
+
+An order can start on WhatsApp, in the digital catalog or at the counter. Pedly brings the three channels together so retailers can confirm quantities, take payments and track deliveries.
+
+![Pedly checkout, catalog, payments and sales](./assets/pedly.webp)
+
+I built Pedly to connect the point of sale to inventory. Each sale updates stock and feeds into the end-of-shift cash reconciliation. Retailers can manage purchases, quotes, promotions, store credit and repayments.
+
+Reports cover sales, expenses and accounts payable. Pedly prepares filing formats for the Dominican tax authority (DGII) and supports pharmacy workflows for batches, expiration dates, prescriptions and insurance sales.
+
+### Pays · Personal finance · Private, closed-source project
+
+I built Pays to see how much I can spend after covering my commitments. The invite-only app imports three months of bank notifications from Gmail and checks for new ones every five minutes. It records income, expenses and transfers, learns from corrections by merchant and separates transfers between my own accounts.
+
+![Pays overview and budgets with fictional data](./assets/pays.webp)
+
+Pays supports manual entries and receipts in image or PDF format. It reconciles transactions against PDF, Excel or CSV statements to catch duplicates and fill in missing entries. It converts over 60 currencies to Dominican pesos at the exchange rate on each transaction date.
+
+The overview covers balances, cards, daily cash flow, spending by merchant and sources of income. Pays tracks recurring payments and budgets, sends transaction notifications, alerts at 80% and 100% of budget limits and weekly summaries. It calculates loan payments, amortization and balances, and sends due date reminders. A financial profile and simulations help compare repayment, savings and investment plans. Reports can be filtered, saved and exported to PDF, Excel or CSV.
+
+## 04 · Stack
 
 - **Interfaces** · Angular, React, TypeScript, JavaScript, RxJS, HTML, CSS, Tailwind CSS and Bootstrap.
 - **Services and data** · C#, .NET, NestJS, Python, SQL Server, PostgreSQL, MongoDB and Firebase.
