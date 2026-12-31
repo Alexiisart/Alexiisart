@@ -92,7 +92,7 @@ I worked on graphic design and web development at the Dominican Telecommunicatio
 
 ## 06 · Public code
 
-[![Documentation and searchable dropdown](./assets/openiis.webp)](https://ui.openiis.org/)
+[![OpenIIS UI · Build interfaces component by component](./assets/openiis-v2.webp)](https://ui.openiis.org/)
 
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Angular components**
 
@@ -100,7 +100,7 @@ I build a library of Angular components that developers can import individually.
 
 [View animation](./assets/ui.svg) · [Explore the library](https://ui.openiis.org/) · [Inspect the search filter](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [Public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-[![Creating a list and sample tasks](./assets/checkliist.webp)](https://checkliist.openiis.org/)
+[![Checkliist · Turn text into tasks, even offline](./assets/checkliist-v2.webp)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Offline checklists**
 

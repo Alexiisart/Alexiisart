@@ -92,7 +92,7 @@ En el Instituto Dominicano de las Telecomunicaciones combiné diseño gráfico y
 
 ## 06 · Proyectos con código público
 
-[![Documentación y selector con búsqueda](./assets/openiis.webp)](https://ui.openiis.org/)
+[![OpenIIS UI · Crea interfaces pieza a pieza](./assets/openiis-v2.webp)](https://ui.openiis.org/)
 
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Componentes para Angular**
 
@@ -100,7 +100,7 @@ Desarrollo una biblioteca de componentes que puedes importar por separado. En el
 
 [Ver animación](./assets/ui.svg) · [Explorar la biblioteca](https://ui.openiis.org/) · [Ver el selector](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-[![Creación de una lista y tareas de ejemplo](./assets/checkliist.webp)](https://checkliist.openiis.org/)
+[![Checkliist · Convierte texto en tareas, incluso sin conexión](./assets/checkliist-v2.webp)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Listas sin conexión**
 
