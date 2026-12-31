@@ -25,8 +25,18 @@ def project(repo, label, branch):
     tag = releases[0]['tag_name'][:12] if releases else ''
     return label, len(files), commit['commit']['committer']['date'][:10], tag
 
+def corner_css():
+    # Keep the visible radius near 16 px as GitHub scales the SVG.
+    rules = []
+    width = 240
+    while width < 2000:
+        start = int(width / 1.022 + 0.5)
+        rules.append(f'@media(min-width:{start}px){{#corners16{{rx:{920*16/width:.3f}px}}}}')
+        width = int(width * 1.045 + 0.5)
+    return ''.join(rules)
+
 def render(data, en):
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="920" height="246" viewBox="0 0 920 246"><rect width="920" height="246" rx="13.1429" fill="#062d28"/><g font-family="Arial,sans-serif" fill="#c4ead0">']
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="920" height="246" viewBox="0 0 920 246"><style>' + corner_css() + '</style><rect id="corners16" width="920" height="246" rx="26.910" fill="#062d28"/><g font-family="Arial,sans-serif" fill="#c4ead0">']
     def line(x,y,size,s):
         parts.append(f'<text x="{x}" y="{y}" font-size="{size}">{escape(str(s))}</text>')
     line(38,46,19,'PUBLIC CODE' if en else 'CÓDIGO PÚBLICO')

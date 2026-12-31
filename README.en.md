@@ -1,4 +1,4 @@
-[![Alexiis Guillen · Senior software engineer and designer · Dominican Republic](./assets/alexiis-22.svg)](https://alexiisdev.framer.website/?lang=en)
+[![Alexiis Guillen · Senior software engineer and designer · Dominican Republic](./assets/alexiis.svg)](https://alexiisdev.framer.website/?lang=en)
 
 **[Portfolio](https://alexiisdev.framer.website/?lang=en)** · [Projects](#projects) · [Public code](#public-code) · [Español](https://github.com/Alexiisart) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Email](mailto:pguillenlar@gmail.com)
 
