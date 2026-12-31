@@ -22,7 +22,9 @@ Los reportes reúnen ventas, gastos y cuentas por pagar. Pedly prepara los forma
 
 ## 02 · ALDO · Dirección General de Aduanas
 
-[![Vehículos, ALDO, viajes y portal de intermediarios · Ver casos en el portafolio](./assets/obras.webp)](https://alexiisdev.framer.website/#seleccion)
+**¿Qué puedo llevar en mi equipaje? ¿Qué necesito para importar?** ALDO permite empezar con una pregunta frecuente o escribir una consulta en el chat.
+
+[![ALDO abierto en la web de Aduanas y en su versión móvil](./assets/aldo.webp)](https://www.aduanas.gob.do/)
 
 Como arquitecto de software en la Dirección General de Aduanas, participé en el desarrollo de ALDO. El asistente virtual responde consultas de la ciudadanía en la [web de Aduanas](https://www.aduanas.gob.do/) y en el canal oficial de WhatsApp.
 
@@ -32,14 +34,39 @@ Como arquitecto de software en la Dirección General de Aduanas, participé en e
 
 En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé código y trabajé con los equipos de backend y bases de datos.
 
-| Producto | Mi aportación |
-| --- | --- |
-| [Cotizador de vehículos](https://autos.segurosreservas.com/#/select-vehicle) | Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas. |
-| [Cotizador de viajes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas) | Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs. |
-| [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado. |
-| Seguros Reservas UI | Desarrollé componentes y servicios compartidos entre aplicaciones. |
-| Inicio de sesión único | Diseñé la experiencia de acceso a los distintos servicios con una sola cuenta. |
-| Enlaces de pago | Contribuí al desarrollo de la interfaz de enlaces de pago. |
+### [Cotizador de vehículos](https://autos.segurosreservas.com/#/select-vehicle)
+
+Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas.
+
+![Selección de vehículo en tema claro y oscuro](./assets/autos.webp)
+
+### [Cotizador de viajes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas)
+
+Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs.
+
+![Formulario de viajeros por grupo de edad](./assets/viajes.webp)
+
+### [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)
+
+Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado.
+
+![Acceso y recuperación de contraseña](./assets/portal.webp)
+
+### Seguros Reservas UI
+
+Desarrollé componentes y servicios compartidos entre aplicaciones.
+
+![Detalle de los controles públicos de ambos cotizadores](./assets/componentes.webp)
+
+*Detalle de los formularios públicos de autos y viajes.*
+
+### Inicio de sesión único
+
+Diseñé la experiencia de acceso a los distintos servicios con una sola cuenta.
+
+### Enlaces de pago
+
+Contribuí al desarrollo de la interfaz de enlaces de pago.
 
 ## 04 · Pays · Finanzas personales · Proyecto personal de código cerrado
 
@@ -53,27 +80,31 @@ El resumen muestra saldos, tarjetas, flujo diario, gastos por comercio y fuentes
 
 ## 05 · [INDOTEL](https://indotel.gob.do) · Desarrollo web
 
+![Sitio público actual de INDOTEL en escritorio y móvil](./assets/indotel.webp)
+
+*Vista actual del sitio institucional como referencia.*
+
 En el Instituto Dominicano de las Telecomunicaciones combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
 
 <a name="codigo-publico"></a>
 
 ## 06 · Proyectos con código público
 
-[![OpenIIS UI · Buscar Italia y seleccionarla con el teclado](./assets/ui.svg)](https://ui.openiis.org/)
+[![Documentación y selector con búsqueda](./assets/openiis.webp)](https://ui.openiis.org/)
 
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Componentes para Angular**
 
 Desarrollo una biblioteca de componentes que puedes importar por separado. En el selector con búsqueda, el usuario puede encontrar una opción por su nombre o descripción y recorrer los resultados con el teclado.
 
-[Explorar la biblioteca](https://ui.openiis.org/) · [Ver el selector](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
+[Ver animación](./assets/ui.svg) · [Explorar la biblioteca](https://ui.openiis.org/) · [Ver el selector](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-[![Checkliist · Convertir texto en tres tareas](./assets/checkliist.svg)](https://checkliist.openiis.org/)
+[![Creación de una lista y tareas de ejemplo](./assets/checkliist.webp)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Listas sin conexión**
 
 Diseñé y desarrollé la interfaz en Angular. Crea una lista, mueve una subtarea y recarga la página. Los cambios se guardan en tu dispositivo. Para llevarte una copia, puedes exportarla a texto o PDF.
 
-[Probar Checkliist](https://checkliist.openiis.org/) · [Ver cómo se genera el PDF](https://github.com/Alexiisart/checklist/blob/main/src/app/services/export/pdf-export.service.ts)
+[Ver animación](./assets/checkliist.svg) · [Probar Checkliist](https://checkliist.openiis.org/) · [Ver cómo se genera el PDF](https://github.com/Alexiisart/checklist/blob/main/src/app/services/export/pdf-export.service.ts)
 
 ## 07 · Stack
 

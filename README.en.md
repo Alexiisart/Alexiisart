@@ -22,7 +22,9 @@ Reports cover sales, expenses and accounts payable. Pedly prepares filing format
 
 ## 02 · ALDO · Dominican Customs
 
-[![Vehicle insurance, ALDO, travel insurance and the broker portal · View case studies](./assets/obras.webp)](https://alexiisdev.framer.website/?lang=en#seleccion)
+**What can I pack in my luggage? What do I need to import goods?** With ALDO, visitors can choose a common question or type their own.
+
+[![ALDO on the Dominican Customs website, desktop and mobile](./assets/aldo.webp)](https://www.aduanas.gob.do/)
 
 As a software architect at the Dominican Customs Authority, I helped build ALDO, a virtual assistant that answers questions on the [Customs website](https://www.aduanas.gob.do/) and the agency’s official WhatsApp channel.
 
@@ -32,14 +34,39 @@ As a software architect at the Dominican Customs Authority, I helped build ALDO,
 
 At **Seguros Reservas**, I led Angular interface development, reviewed code and worked with the backend and database teams.
 
-| Product | My contribution |
-| --- | --- |
-| [Vehicle insurance quotes](https://autos.segurosreservas.com/#/select-vehicle) | Designed the experience and built much of the interface for selecting a vehicle and comparing premiums. |
-| [Travel insurance quotes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas) | Designed the interface and built much of the quote and purchase flow using reusable components and API integrations. |
-| [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Built forms for managing clients, policies and quotes. Authorized access required. |
-| Seguros Reservas UI | Built shared components and services for multiple applications. |
-| Single sign-on | Designed the experience of accessing multiple services with one account. |
-| Payment links | Contributed to the payment link interface. |
+### [Vehicle insurance quotes](https://autos.segurosreservas.com/#/select-vehicle)
+
+Designed the experience and built much of the interface for selecting a vehicle and comparing premiums.
+
+![Vehicle selection in light and dark mode](./assets/autos.webp)
+
+### [Travel insurance quotes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas)
+
+Designed the interface and built much of the quote and purchase flow using reusable components and API integrations.
+
+![Traveler form by age group](./assets/viajes.webp)
+
+### [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)
+
+Built forms for managing clients, policies and quotes. Authorized access required.
+
+![Sign-in and password recovery](./assets/portal.webp)
+
+### Seguros Reservas UI
+
+Built shared components and services for multiple applications.
+
+![Controls from both public quote forms](./assets/componentes.webp)
+
+*Details from the public vehicle and travel forms.*
+
+### Single sign-on
+
+Designed the experience of accessing multiple services with one account.
+
+### Payment links
+
+Contributed to the payment link interface.
 
 ## 04 · Pays · Personal finance · Private, closed-source project
 
@@ -53,27 +80,31 @@ The overview covers balances, cards, daily cash flow, spending by merchant and s
 
 ## 05 · [INDOTEL](https://indotel.gob.do) · Web development
 
+![Current INDOTEL public website, desktop and mobile](./assets/indotel.webp)
+
+*Current institutional website shown for context.*
+
 I worked on graphic design and web development at the Dominican Telecommunications Institute. [See my design work on Behance](https://www.behance.net/alexiisguillen1)
 
 <a name="public-code"></a>
 
 ## 06 · Public code
 
-[![OpenIIS UI · Find Italy and select it with the keyboard](./assets/ui.svg)](https://ui.openiis.org/)
+[![Documentation and searchable dropdown](./assets/openiis.webp)](https://ui.openiis.org/)
 
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Angular components**
 
 I build a library of Angular components that developers can import individually. The searchable dropdown lets people find an option by name or description and navigate the results with a keyboard.
 
-[Explore the library](https://ui.openiis.org/) · [Inspect the search filter](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [Public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
+[View animation](./assets/ui.svg) · [Explore the library](https://ui.openiis.org/) · [Inspect the search filter](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [Public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-[![Checkliist · Turn text into three tasks](./assets/checkliist.svg)](https://checkliist.openiis.org/)
+[![Creating a list and sample tasks](./assets/checkliist.webp)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Offline checklists**
 
 I designed and built the Angular interface. Create a list, move a subtask and reload the page. Your changes stay on your device. You can also export a copy as plain text or PDF.
 
-[Try Checkliist](https://checkliist.openiis.org/) · [See how PDF export works](https://github.com/Alexiisart/checklist/blob/main/src/app/services/export/pdf-export.service.ts)
+[View animation](./assets/checkliist.svg) · [Try Checkliist](https://checkliist.openiis.org/) · [See how PDF export works](https://github.com/Alexiisart/checklist/blob/main/src/app/services/export/pdf-export.service.ts)
 
 ## 07 · Stack
 
