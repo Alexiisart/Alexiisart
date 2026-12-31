@@ -24,7 +24,7 @@ Los reportes reúnen ventas, gastos y cuentas por pagar. Pedly prepara los forma
 
 **¿Qué puedo llevar en mi equipaje? ¿Qué necesito para importar?** ALDO permite empezar con una pregunta frecuente o escribir una consulta en el chat.
 
-[![ALDO abierto en la web de Aduanas y en su versión móvil](./assets/aldo.webp)](https://www.aduanas.gob.do/)
+[![ALDO · Viaja con respuestas. Ilustración conceptual de una consulta sobre equipaje.](./assets/aldo-viaja.webp)](https://www.aduanas.gob.do/)
 
 Como arquitecto de software en la Dirección General de Aduanas, participé en el desarrollo de ALDO. El asistente virtual responde consultas de la ciudadanía en la [web de Aduanas](https://www.aduanas.gob.do/) y en el canal oficial de WhatsApp.
 

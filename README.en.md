@@ -24,7 +24,7 @@ Reports cover sales, expenses and accounts payable. Pedly prepares filing format
 
 **What can I pack in my luggage? What do I need to import goods?** With ALDO, visitors can choose a common question or type their own.
 
-[![ALDO on the Dominican Customs website, desktop and mobile](./assets/aldo.webp)](https://www.aduanas.gob.do/)
+[![ALDO · Travel with answers. Concept illustration of a conversation about luggage.](./assets/aldo-viaja.webp)](https://www.aduanas.gob.do/)
 
 As a software architect at the Dominican Customs Authority, I helped build ALDO, a virtual assistant that answers questions on the [Customs website](https://www.aduanas.gob.do/) and the agency’s official WhatsApp channel.
 
