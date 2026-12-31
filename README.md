@@ -38,35 +38,37 @@ En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé 
 
 Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas.
 
-![Selección de vehículo en tema claro y oscuro](./assets/autos.webp)
+![Compara primas para tu vehículo](./assets/sr-autos.webp)
 
 ### [Cotizador de viajes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas)
 
 Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs.
 
-![Formulario de viajeros por grupo de edad](./assets/viajes.webp)
+![Cotiza un seguro para quienes viajan contigo](./assets/sr-viajes.webp)
 
 ### [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)
 
 Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado.
 
-![Acceso y recuperación de contraseña](./assets/portal.webp)
+![Gestiona clientes, pólizas y cotizaciones](./assets/sr-portal.webp)
 
 ### Seguros Reservas UI
 
 Desarrollé componentes y servicios compartidos entre aplicaciones.
 
-![Detalle de los controles públicos de ambos cotizadores](./assets/componentes.webp)
-
-*Detalle de los formularios públicos de autos y viajes.*
+![Componentes reutilizables en Angular](./assets/sr-ui.webp)
 
 ### Inicio de sesión único
 
 Diseñé la experiencia de acceso a los distintos servicios con una sola cuenta.
 
+![Una cuenta para varios servicios](./assets/sr-sso.webp)
+
 ### Enlaces de pago
 
 Contribuí al desarrollo de la interfaz de enlaces de pago.
+
+![Inicia un pago desde un enlace](./assets/sr-pago.webp)
 
 ## 04 · Pays · Finanzas personales · Proyecto personal de código cerrado
 

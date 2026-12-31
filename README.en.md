@@ -38,35 +38,37 @@ At **Seguros Reservas**, I led Angular interface development, reviewed code and 
 
 Designed the experience and built much of the interface for selecting a vehicle and comparing premiums.
 
-![Vehicle selection in light and dark mode](./assets/autos.webp)
+![Compare premiums for your vehicle](./assets/sr-autos.webp)
 
 ### [Travel insurance quotes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas)
 
 Designed the interface and built much of the quote and purchase flow using reusable components and API integrations.
 
-![Traveler form by age group](./assets/viajes.webp)
+![Travel insurance for your group](./assets/sr-viajes.webp)
 
 ### [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)
 
 Built forms for managing clients, policies and quotes. Authorized access required.
 
-![Sign-in and password recovery](./assets/portal.webp)
+![Manage clients, policies and quotes](./assets/sr-portal.webp)
 
 ### Seguros Reservas UI
 
 Built shared components and services for multiple applications.
 
-![Controls from both public quote forms](./assets/componentes.webp)
-
-*Details from the public vehicle and travel forms.*
+![Reusable Angular components](./assets/sr-ui.webp)
 
 ### Single sign-on
 
 Designed the experience of accessing multiple services with one account.
 
+![One account for multiple services](./assets/sr-sso.webp)
+
 ### Payment links
 
 Contributed to the payment link interface.
+
+![Start a payment from a link](./assets/sr-pago.webp)
 
 ## 04 · Pays · Personal finance · Private, closed-source project
 
