@@ -12,7 +12,7 @@ I’m **Pedro Alexis Guillen Lar**, a senior software engineer, designer and fou
 
 An order can start on WhatsApp, in the digital catalog or at the counter. Pedly brings the three channels together so retailers can confirm quantities, take payments and track deliveries.
 
-![Pedly checkout, catalog, payments and sales](./assets/pedly.webp)
+![Pedly checkout, catalog, payments and sales](./assets/pedly.svg)
 
 I built Pedly to connect the point of sale to inventory. Each sale updates stock and feeds into the end-of-shift cash reconciliation. Retailers can manage purchases, quotes, promotions, store credit and repayments.
 
@@ -24,7 +24,7 @@ Reports cover sales, expenses and accounts payable. Pedly prepares filing format
 
 **What can I pack in my luggage? What do I need to import goods?** With ALDO, visitors can choose a common question or type their own.
 
-[![ALDO · Travel with answers. Concept illustration of a conversation about luggage.](./assets/aldo-viaja.webp)](https://www.aduanas.gob.do/)
+[![ALDO · Travel with answers. Concept illustration of a conversation about luggage.](./assets/aldo-viaja.svg)](https://www.aduanas.gob.do/)
 
 As a software architect at the Dominican Customs Authority, I helped build ALDO, a virtual assistant that answers questions on the [Customs website](https://www.aduanas.gob.do/) and the agency’s official WhatsApp channel.
 
@@ -38,43 +38,43 @@ At **Seguros Reservas**, I led Angular interface development, reviewed code and 
 
 Designed the experience and built much of the interface for selecting a vehicle and comparing premiums.
 
-![Compare premiums for your vehicle](./assets/sr-autos.webp)
+![Compare premiums for your vehicle](./assets/sr-autos.svg)
 
 ### [Travel insurance quotes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas)
 
 Designed the interface and built much of the quote and purchase flow using reusable components and API integrations.
 
-![Travel insurance for your group](./assets/sr-viajes.webp)
+![Travel insurance for your group](./assets/sr-viajes.svg)
 
 ### [Broker portal](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)
 
 Built forms for managing clients, policies and quotes. Authorized access required.
 
-![Manage clients, policies and quotes](./assets/sr-portal.webp)
+![Manage clients, policies and quotes](./assets/sr-portal.svg)
 
 ### Seguros Reservas UI
 
 Built shared components and services for multiple applications.
 
-![Reusable Angular components](./assets/sr-ui.webp)
+![Reusable Angular components](./assets/sr-ui.svg)
 
 ### Single sign-on
 
 Designed the experience of accessing multiple services with one account.
 
-![One account for multiple services](./assets/sr-sso.webp)
+![One account for multiple services](./assets/sr-sso.svg)
 
 ### Payment links
 
 Contributed to the payment link interface.
 
-![Start a payment from a link](./assets/sr-pago.webp)
+![Start a payment from a link](./assets/sr-pago.svg)
 
 ## 04 · Pays · Personal finance · Private, closed-source project
 
 I built Pays to see how much I can spend after covering my commitments. The invite-only app imports three months of bank notifications from Gmail and checks for new ones every five minutes. It records income, expenses and transfers, learns from corrections by merchant and separates transfers between my own accounts.
 
-![Pays overview and budgets with fictional data](./assets/pays.webp)
+![Pays overview and budgets with fictional data](./assets/pays.svg)
 
 Pays supports manual entries and receipts in image or PDF format. It reconciles transactions against PDF, Excel or CSV statements to catch duplicates and fill in missing entries. It converts over 60 currencies to Dominican pesos at the exchange rate on each transaction date.
 
@@ -82,7 +82,7 @@ The overview covers balances, cards, daily cash flow, spending by merchant and s
 
 ## 05 · [INDOTEL](https://indotel.gob.do) · Web development
 
-![INDOTEL · A country in tune. Dotted waves represent telecommunications signals.](./assets/indotel-sintonia.webp)
+![INDOTEL · A country in tune. Dotted waves represent telecommunications signals.](./assets/indotel-sintonia.svg)
 
 I worked on graphic design and web development at the Dominican Telecommunications Institute. [See my design work on Behance](https://www.behance.net/alexiisguillen1)
 
@@ -90,7 +90,7 @@ I worked on graphic design and web development at the Dominican Telecommunicatio
 
 ## 06 · Public code
 
-[![OpenIIS UI · Build interfaces component by component](./assets/openiis-v2.webp)](https://ui.openiis.org/)
+[![OpenIIS UI · Build interfaces component by component](./assets/openiis-v2.svg)](https://ui.openiis.org/)
 
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Angular components**
 
@@ -98,7 +98,7 @@ I build a library of Angular components that developers can import individually.
 
 [View animation](./assets/ui.svg) · [Explore the library](https://ui.openiis.org/) · [Inspect the search filter](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [Public API](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-[![Checkliist · Turn text into tasks, even offline](./assets/checkliist-v2.webp)](https://checkliist.openiis.org/)
+[![Checkliist · Turn text into tasks, even offline](./assets/checkliist-v2.svg)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Offline checklists**
 

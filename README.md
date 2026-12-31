@@ -12,7 +12,7 @@ Soy **Pedro Alexis Guillen Lar**, ingeniero de software sénior, diseñador y fu
 
 Un pedido puede empezar en WhatsApp, en el catálogo digital o en el mostrador. Pedly reúne los tres canales para que el comercio confirme cantidades, cobre y siga cada entrega.
 
-![Punto de venta, catálogo, cobro y ventas semanales de Pedly](./assets/pedly.webp)
+![Punto de venta, catálogo, cobro y ventas semanales de Pedly](./assets/pedly.svg)
 
 Desarrollé Pedly para conectar el punto de venta con el inventario. Cada venta actualiza las existencias y queda registrada para el cuadre de caja. El negocio también puede gestionar compras, cotizaciones, promociones, ventas a crédito y abonos.
 
@@ -24,7 +24,7 @@ Los reportes reúnen ventas, gastos y cuentas por pagar. Pedly prepara los forma
 
 **¿Qué puedo llevar en mi equipaje? ¿Qué necesito para importar?** ALDO permite empezar con una pregunta frecuente o escribir una consulta en el chat.
 
-[![ALDO · Viaja con respuestas. Ilustración conceptual de una consulta sobre equipaje.](./assets/aldo-viaja.webp)](https://www.aduanas.gob.do/)
+[![ALDO · Viaja con respuestas. Ilustración conceptual de una consulta sobre equipaje.](./assets/aldo-viaja.svg)](https://www.aduanas.gob.do/)
 
 Como arquitecto de software en la Dirección General de Aduanas, participé en el desarrollo de ALDO. El asistente virtual responde consultas de la ciudadanía en la [web de Aduanas](https://www.aduanas.gob.do/) y en el canal oficial de WhatsApp.
 
@@ -38,43 +38,43 @@ En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé 
 
 Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas.
 
-![Compara primas para tu vehículo](./assets/sr-autos.webp)
+![Compara primas para tu vehículo](./assets/sr-autos.svg)
 
 ### [Cotizador de viajes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas)
 
 Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs.
 
-![Cotiza un seguro para quienes viajan contigo](./assets/sr-viajes.webp)
+![Cotiza un seguro para quienes viajan contigo](./assets/sr-viajes.svg)
 
 ### [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion)
 
 Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado.
 
-![Gestiona clientes, pólizas y cotizaciones](./assets/sr-portal.webp)
+![Gestiona clientes, pólizas y cotizaciones](./assets/sr-portal.svg)
 
 ### Seguros Reservas UI
 
 Desarrollé componentes y servicios compartidos entre aplicaciones.
 
-![Componentes reutilizables en Angular](./assets/sr-ui.webp)
+![Componentes reutilizables en Angular](./assets/sr-ui.svg)
 
 ### Inicio de sesión único
 
 Diseñé la experiencia de acceso a los distintos servicios con una sola cuenta.
 
-![Una cuenta para varios servicios](./assets/sr-sso.webp)
+![Una cuenta para varios servicios](./assets/sr-sso.svg)
 
 ### Enlaces de pago
 
 Contribuí al desarrollo de la interfaz de enlaces de pago.
 
-![Inicia un pago desde un enlace](./assets/sr-pago.webp)
+![Inicia un pago desde un enlace](./assets/sr-pago.svg)
 
 ## 04 · Pays · Finanzas personales · Proyecto personal de código cerrado
 
 Desarrollé Pays para saber cuánto puedo gastar después de cubrir mis compromisos. La aplicación, de acceso por invitación, importa los últimos tres meses de avisos bancarios de Gmail y revisa los nuevos cada cinco minutos. Registra ingresos, gastos y transferencias, aprende de las correcciones por comercio y separa los traspasos entre cuentas propias.
 
-![Resumen y presupuestos de Pays con datos ficticios](./assets/pays.webp)
+![Resumen y presupuestos de Pays con datos ficticios](./assets/pays.svg)
 
 Pays admite registros manuales y comprobantes en imagen o PDF. Compara los movimientos con estados de cuenta en PDF, Excel o CSV para detectar duplicados y completar lo que falta. Convierte más de 60 monedas a pesos dominicanos con la tasa del día de cada operación.
 
@@ -82,7 +82,7 @@ El resumen muestra saldos, tarjetas, flujo diario, gastos por comercio y fuentes
 
 ## 05 · [INDOTEL](https://indotel.gob.do) · Desarrollo web
 
-![INDOTEL · Un país en sintonía. Ondas de puntos que representan señales de telecomunicaciones.](./assets/indotel-sintonia.webp)
+![INDOTEL · Un país en sintonía. Ondas de puntos que representan señales de telecomunicaciones.](./assets/indotel-sintonia.svg)
 
 En el Instituto Dominicano de las Telecomunicaciones combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
 
@@ -90,7 +90,7 @@ En el Instituto Dominicano de las Telecomunicaciones combiné diseño gráfico y
 
 ## 06 · Proyectos con código público
 
-[![OpenIIS UI · Crea interfaces pieza a pieza](./assets/openiis-v2.webp)](https://ui.openiis.org/)
+[![OpenIIS UI · Crea interfaces pieza a pieza](./assets/openiis-v2.svg)](https://ui.openiis.org/)
 
 **[OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · Componentes para Angular**
 
@@ -98,7 +98,7 @@ Desarrollo una biblioteca de componentes que puedes importar por separado. En el
 
 [Ver animación](./assets/ui.svg) · [Explorar la biblioteca](https://ui.openiis.org/) · [Ver el selector](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/lib/dropdowns/searchable-dropdown.component.ts#L207-L211) · [API pública](https://github.com/Alexiisart/openiis-ui/blob/master/projects/openiis/src/public-api.ts)
 
-[![Checkliist · Convierte texto en tareas, incluso sin conexión](./assets/checkliist-v2.webp)](https://checkliist.openiis.org/)
+[![Checkliist · Convierte texto en tareas, incluso sin conexión](./assets/checkliist-v2.svg)](https://checkliist.openiis.org/)
 
 **[Checkliist](https://github.com/Alexiisart/checklist) · Listas sin conexión**
 
