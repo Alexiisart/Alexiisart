@@ -26,7 +26,7 @@ def project(repo, label, branch):
     return label, len(files), commit['commit']['committer']['date'][:10], tag
 
 def render(data, en):
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="920" height="246" viewBox="0 0 920 246"><rect width="920" height="246" rx="9" fill="#062d28"/><g font-family="Arial,sans-serif" fill="#c4ead0">']
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="920" height="246" viewBox="0 0 920 246"><rect width="920" height="246" rx="13.1429" fill="#062d28"/><g font-family="Arial,sans-serif" fill="#c4ead0">']
     def line(x,y,size,s):
         parts.append(f'<text x="{x}" y="{y}" font-size="{size}">{escape(str(s))}</text>')
     line(38,46,19,'PUBLIC CODE' if en else 'CÓDIGO PÚBLICO')
