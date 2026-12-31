@@ -1,16 +1,63 @@
 [![Alexiis Guillen · Ingeniero de software sénior y diseñador · República Dominicana](./assets/alexiis.svg)](https://alexiisdev.framer.website/)
 
-**[Portafolio](https://alexiisdev.framer.website/)** · [OpenIIS UI](https://github.com/Alexiisart/openiis-ui) · [Checkliist](https://github.com/Alexiisart/checklist) · [English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Contacto](mailto:pguillenlar@gmail.com)
+**[Portafolio](https://alexiisdev.framer.website/)** · [Proyectos](#proyectos) · [Código público](#codigo-publico) · [English](https://github.com/Alexiisart/Alexiisart/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/alexiisart/) · [Contacto](mailto:pguillenlar@gmail.com)
 
 Soy **Pedro Alexis Guillen Lar**, ingeniero de software sénior, diseñador y fundador de **OpenIIS**. Llevo más de siete años desarrollando software desde República Dominicana.
-
-
 
 <a name="proyectos"></a>
 
 <a name="muestras-y-proyectos"></a>
 
-## 01 · Proyectos con código público
+## 01 · [Pedly](https://pedlydo.app/) · Gestión comercial
+
+Un pedido puede empezar en WhatsApp, en el catálogo digital o en el mostrador. Pedly reúne los tres canales para que el comercio confirme cantidades, cobre y siga cada entrega.
+
+![Punto de venta, catálogo, cobro y ventas semanales de Pedly](./assets/pedly.webp)
+
+Desarrollé Pedly para conectar el punto de venta con el inventario. Cada venta actualiza las existencias y queda registrada para el cuadre de caja. El negocio también puede gestionar compras, cotizaciones, promociones, ventas a crédito y abonos.
+
+Los reportes reúnen ventas, gastos y cuentas por pagar. Pedly prepara los formatos para la DGII y contempla necesidades de las farmacias, como el control de lotes, vencimientos, recetas y ventas con seguro.
+
+<a name="aduanas"></a>
+
+## 02 · ALDO · Dirección General de Aduanas
+
+[![Vehículos, ALDO, viajes y portal de intermediarios · Ver casos en el portafolio](./assets/obras.webp)](https://alexiisdev.framer.website/#seleccion)
+
+Como arquitecto de software en la Dirección General de Aduanas, participé en el desarrollo de ALDO. El asistente virtual responde consultas de la ciudadanía en la [web de Aduanas](https://www.aduanas.gob.do/) y en el canal oficial de WhatsApp.
+
+<a name="seguros-reservas"></a>
+
+## 03 · Seguros Reservas
+
+En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé código y trabajé con los equipos de backend y bases de datos.
+
+| Producto | Mi aportación |
+| --- | --- |
+| [Cotizador de vehículos](https://autos.segurosreservas.com/#/select-vehicle) | Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas. |
+| [Cotizador de viajes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas) | Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs. |
+| [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado. |
+| Seguros Reservas UI | Desarrollé componentes y servicios compartidos entre aplicaciones. |
+| Inicio de sesión único | Diseñé la experiencia de acceso a los distintos servicios con una sola cuenta. |
+| Enlaces de pago | Contribuí al desarrollo de la interfaz de enlaces de pago. |
+
+## 04 · Pays · Finanzas personales · Proyecto personal de código cerrado
+
+Desarrollé Pays para saber cuánto puedo gastar después de cubrir mis compromisos. La aplicación, de acceso por invitación, importa los últimos tres meses de avisos bancarios de Gmail y revisa los nuevos cada cinco minutos. Registra ingresos, gastos y transferencias, aprende de las correcciones por comercio y separa los traspasos entre cuentas propias.
+
+![Resumen y presupuestos de Pays con datos ficticios](./assets/pays.webp)
+
+Pays admite registros manuales y comprobantes en imagen o PDF. Compara los movimientos con estados de cuenta en PDF, Excel o CSV para detectar duplicados y completar lo que falta. Convierte más de 60 monedas a pesos dominicanos con la tasa del día de cada operación.
+
+El resumen muestra saldos, tarjetas, flujo diario, gastos por comercio y fuentes de ingreso. Permite organizar pagos recurrentes, controlar presupuestos y recibir notificaciones, alertas al 80 % y 100 % y un resumen semanal. Calcula cuotas, amortización y saldos de préstamos, y recuerda vencimientos. El perfil financiero y los simuladores permiten comparar planes de pago, ahorro e inversión. Los reportes se pueden filtrar, guardar y exportar en PDF, Excel o CSV.
+
+## 05 · [INDOTEL](https://indotel.gob.do) · Desarrollo web
+
+En el Instituto Dominicano de las Telecomunicaciones combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
+
+<a name="codigo-publico"></a>
+
+## 06 · Proyectos con código público
 
 [![OpenIIS UI · Buscar Italia y seleccionarla con el teclado](./assets/ui.svg)](https://ui.openiis.org/)
 
@@ -28,53 +75,7 @@ Diseñé y desarrollé la interfaz en Angular. Crea una lista, mueve una subtare
 
 [Probar Checkliist](https://checkliist.openiis.org/) · [Ver cómo se genera el PDF](https://github.com/Alexiisart/checklist/blob/main/src/app/services/export/pdf-export.service.ts)
 
-<a name="seguros-reservas"></a>
-
-## 02 · Seguros Reservas y Aduanas
-
-[![Vehículos, ALDO, viajes y portal de intermediarios · Ver casos en el portafolio](./assets/obras.webp)](https://alexiisdev.framer.website/#seleccion)
-
-Me interesa lo que pasa entre una pantalla y otra. Cuando alguien compara dos pólizas, por ejemplo, las reglas del seguro determinan qué opciones puede elegir. Mi trabajo es traducir esas reglas en código y hacer que las diferencias se entiendan de un vistazo.
-
-En **Seguros Reservas** lideré el desarrollo de interfaces en Angular, revisé código y trabajé con los equipos de backend y bases de datos.
-
-| Producto | Mi aportación |
-| --- | --- |
-| [Seguro de vehículos](https://autos.segurosreservas.com/#/select-vehicle) | Diseñé la experiencia y desarrollé gran parte de la interfaz para seleccionar un vehículo y comparar primas. |
-| [Seguro de viajes](https://viajes.segurosreservas.com/#/travelers-step?sourceclientlink=PortalSegurosReservas) | Diseñé la interfaz y desarrollé gran parte del flujo de cotización y compra con componentes reutilizables e integración de APIs. |
-| [Portal de intermediarios](https://app.segurosreservas.com/Intermediarios/#/iniciar-sesion) | Implementé formularios de gestión de clientes, pólizas y cotizaciones. Requiere acceso autorizado. |
-
-También desarrollé componentes y servicios compartidos para **Seguros Reservas UI**, diseñé la experiencia de inicio de sesión único y contribuí a la interfaz de enlaces de pago.
-
-<a name="aduanas"></a>
-
-En la **Dirección General de Aduanas** participé junto al equipo en el desarrollo de **ALDO**, el asistente virtual que orienta a la ciudadanía en la [web de Aduanas](https://www.aduanas.gob.do/) y en el canal oficial de WhatsApp.
-
-En **[INDOTEL](https://indotel.gob.do)** combiné diseño gráfico y desarrollo web. [Ver mi trabajo de diseño en Behance](https://www.behance.net/alexiisguillen1)
-
-## 03 · Productos propios
-
-### [Pedly](https://pedlydo.app/) · Gestión comercial
-
-Un pedido puede empezar en WhatsApp, en el catálogo digital o en el mostrador. Pedly reúne los tres canales para que el comercio confirme cantidades, cobre y siga cada entrega.
-
-![Punto de venta, catálogo, cobro y ventas semanales de Pedly](./assets/pedly.webp)
-
-Desarrollé Pedly para conectar el punto de venta con el inventario. Cada venta actualiza las existencias y queda registrada para el cuadre de caja. El negocio también puede gestionar compras, cotizaciones, promociones, ventas a crédito y abonos.
-
-Los reportes reúnen ventas, gastos y cuentas por pagar. Pedly prepara los formatos para la DGII y contempla necesidades de las farmacias, como el control de lotes, vencimientos, recetas y ventas con seguro.
-
-### Pays · Finanzas personales · Proyecto personal de código cerrado
-
-Desarrollé Pays para saber cuánto puedo gastar después de cubrir mis compromisos. La aplicación, de acceso por invitación, importa los últimos tres meses de avisos bancarios de Gmail y revisa los nuevos cada cinco minutos. Registra ingresos, gastos y transferencias, aprende de las correcciones por comercio y separa los traspasos entre cuentas propias.
-
-![Resumen y presupuestos de Pays con datos ficticios](./assets/pays.webp)
-
-Pays admite registros manuales y comprobantes en imagen o PDF. Compara los movimientos con estados de cuenta en PDF, Excel o CSV para detectar duplicados y completar lo que falta. Convierte más de 60 monedas a pesos dominicanos con la tasa del día de cada operación.
-
-El resumen muestra saldos, tarjetas, flujo diario, gastos por comercio y fuentes de ingreso. Permite organizar pagos recurrentes, controlar presupuestos y recibir notificaciones, alertas al 80 % y 100 % y un resumen semanal. Calcula cuotas, amortización y saldos de préstamos, y recuerda vencimientos. El perfil financiero y los simuladores permiten comparar planes de pago, ahorro e inversión. Los reportes se pueden filtrar, guardar y exportar en PDF, Excel o CSV.
-
-## 04 · Stack
+## 07 · Stack
 
 - **Interfaces** · Angular, React, TypeScript, JavaScript, RxJS, HTML, CSS, Tailwind CSS y Bootstrap.
 - **Servicios y datos** · C#, .NET, NestJS, Python, SQL Server, PostgreSQL, MongoDB y Firebase.
